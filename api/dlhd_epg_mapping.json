@@ -585,7 +585,7 @@
  },
  "BNT 3 Bulgaria": {
   "epg_id": "БНТ 3 HD.bg",
-  "epg_source": "GLOBETV2",
+  "epg_source": "OEPG_BG",
   "score": 1.0,
   "programs": 62,
   "display": "БНТ 3 HD.bg",
@@ -768,8 +768,8 @@
   "country_match": null
  },
  "Cartoon Network": {
-  "epg_id": "Cartoon.Network.fr",
-  "epg_source": "FR1",
+  "epg_id": "cartoon-network",
+  "epg_source": "BGTV",
   "score": 0.95,
   "programs": 961,
   "display": "Cartoon Network",
@@ -5457,7 +5457,7 @@
  },
  "KHL Tv": {
   "epg_id": "KHL.bg",
-  "epg_source": "GLOBETV2",
+  "epg_source": "OEPG_BG",
   "score": 0.95,
   "programs": 51,
   "display": "KHL.bg",

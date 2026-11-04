@@ -105,8 +105,8 @@ ALL_CHANNELS_NOT_SORTED = {
             ],
             "url_hd": "",
             "image": "https://www.predavatel.com/bg/tv/cable-sat_img/max-one.png",
-            "epg_id": "",
-            "epg_source": "",
+            "epg_id": "Max One.bg",
+            "epg_source": "A1MAXONE",
         },
         "Max Sport 1": {
             "url": [
@@ -119,8 +119,8 @@ ALL_CHANNELS_NOT_SORTED = {
             ],
             "url_hd": "https://www.gledaitv.fan/max-sport-1-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/max-sport-1-bg.png",
-            "epg_id": "MAX.Sport.1.bg",
-            "epg_source": "BG1",
+            "epg_id": "max-sport-1",
+            "epg_source": "BGTV",
         },
         "Max Sport 2": {
             "url": ["https://www.gledaitv.fan/max-sport-2-alternative-live-tv.html",
@@ -132,8 +132,8 @@ ALL_CHANNELS_NOT_SORTED = {
                     ],
             "url_hd": "https://www.gledaitv.fan/max-sport-2-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/max-sport-2-bg.png",
-            "epg_id": "MAX.Sport.2.bg",
-            "epg_source": "BG1",
+            "epg_id": "max-sport-2",
+            "epg_source": "BGTV",
         },
         "Max Sport 3": {
             "url": [
@@ -146,8 +146,8 @@ ALL_CHANNELS_NOT_SORTED = {
             ],
             "url_hd": "https://www.gledaitv.fan/max-sport-3-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/max-sport-3-bg.png",
-            "epg_id": "MAX.Sport.3.bg",
-            "epg_source": "BG1",
+            "epg_id": "max-sport-3",
+            "epg_source": "BGTV",
         },
         "Max Sport 4": {
             "url": [
@@ -160,8 +160,8 @@ ALL_CHANNELS_NOT_SORTED = {
             ],
             "url_hd": "https://www.gledaitv.fan/max-sport-4-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/max-sport-4-bg.png",
-            "epg_id": "MAX.Sport.4.bg",
-            "epg_source": "BG1",
+            "epg_id": "max-sport-4",
+            "epg_source": "BGTV",
         },
         "Nova Sport": {
             "url": [
@@ -485,8 +485,8 @@ ALL_CHANNELS_NOT_SORTED = {
             "url": ["https://www.gledaitv.fan/movie-star-live-tv.html"],
             "url_hd": "https://www.gledaitv.fan/movie-star-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/movie-star-bg.png",
-            "epg_id": "MovieSTAR.bg",
-            "epg_source": "BG1",
+            "epg_id": "moviestar",
+            "epg_source": "BGTV",
         },
         "STAR Channel": {
             "url": [
@@ -758,7 +758,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url_hd": "https://www.gledaitv.fan/bnt-3-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/bnt-3-bg.png",
             "epg_id": "БНТ 3 HD.bg",
-            "epg_source": "GLOBETV2",
+            "epg_source": "OEPG_BG",
         },
         "BNT 4": {
             "url": [
@@ -772,7 +772,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url_hd": "https://www.gledaitv.fan/bnt-4-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/bnt-4-bg.png",
             "epg_id": "БНТ 4 HD.bg",
-            "epg_source": "GLOBETV2",
+            "epg_source": "OEPG_BG",
         },
         "bTV": {
             "url": [
@@ -808,7 +808,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url_hd": "",
             "image": "https://www.predavatel.com/bg/tv/cable-sat_img/vtk.svg",
             "epg_id": "VTK.bg",
-            "epg_source": "GLOBETV2",
+            "epg_source": "OEPG_BG",
         },
         "SKAT": {
             "url": [
@@ -819,7 +819,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url_hd": "",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/skat-bg.png",
             "epg_id": "СКАТ.bg",
-            "epg_source": "GLOBETV2",
+            "epg_source": "OEPG_BG",
         },
         "7/8 TV": {
             "url": [
@@ -830,7 +830,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url_hd": "",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/7-8-tv-bg.png",
             "epg_id": "7/8 TV HD.bg",
-            "epg_source": "GLOBETV2",
+            "epg_source": "OEPG_BG",
         },
         "Evrokom": {
             "url": [
@@ -870,8 +870,8 @@ ALL_CHANNELS_NOT_SORTED = {
             ],
             "url_hd": "https://www.gledaitv.fan/cartoon-network-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/united-states/cartoon-network-us.png",
-            "epg_id": "Cartoon.Network.bg",
-            "epg_source": "BG1",
+            "epg_id": "cartoon-network",
+            "epg_source": "BGTV",
         },
         "E Kids": {
             "url": [
@@ -1075,7 +1075,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url_hd": "",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/travel-tv-bg.png",
             "epg_id": "Travel TV.bg",
-            "epg_source": "GLOBETV2",
+            "epg_source": "OEPG_BG",
         },
         "TVN": {
             "url": ["https://www.gledaitv.fan/tvn-live-tv.html", "https://www.gledaitv.fan/tvn-alternative-live-tv.html"],
@@ -1252,7 +1252,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url_hd": "https://www.gledaitv.fan/balkanika-tv-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/balkanika-music-television-bg.png",
             "epg_id": "Балканика HD.bg",
-            "epg_source": "GLOBETV2",
+            "epg_source": "OEPG_BG",
         },
         "Rodina Tv": {
             "url": [
@@ -1263,7 +1263,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url_hd": "",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/tv-rodina-bg.png",
             "epg_id": "Rodina TV.bg",
-            "epg_source": "GLOBETV2",
+            "epg_source": "OEPG_BG",
         },
         "DSTV": {
             "url": [
@@ -1276,7 +1276,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url_hd": "https://www.gledaitv.fan/dstv-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/dstv-bg.png",
             "epg_id": "DSTV.bg",
-            "epg_source": "GLOBETV2",
+            "epg_source": "OEPG_BG",
         },
         "City Tv": {
             "url": [
@@ -1297,7 +1297,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url_hd": "https://www.gledaitv.fan/fen-tv-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/fen-folk-tv-bg.png",
             "epg_id": "ФЕН ТВ HD.bg",
-            "epg_source": "GLOBETV2",
+            "epg_source": "OEPG_BG",
         },
         "Kral Pop Tv": {
             "url": ["https://www.gledaitv.fan/kral-pop-tv-live-tv.html", "https://www.gledaitv.fan/kral-pop-tv-alternative-live-tv.html"],
@@ -1317,7 +1317,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url_hd": "https://www.gledaitv.fan/planeta-folk-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/planeta-folk-bg.png",
             "epg_id": "Планета Фолк HD.bg",
-            "epg_source": "GLOBETV2",
+            "epg_source": "OEPG_BG",
         },
         "Folklor TV": {
             "url": [
@@ -1328,7 +1328,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url_hd": "",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/folklor-tv-bg.png",
             "epg_id": "Folklor.bg",
-            "epg_source": "GLOBETV2",
+            "epg_source": "OEPG_BG",
         },
         "Planeta HD BG": {
             "url": [
@@ -1341,7 +1341,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url_hd": "https://www.gledaitv.fan/planeta-hd-bg-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/planeta-bg.png",
             "epg_id": "Планета HD.bg",
-            "epg_source": "GLOBETV2",
+            "epg_source": "OEPG_BG",
         },
         "Power Türk": {
             "url": ["https://www.gledaitv.fan/power-turk-live-tv.html", "https://www.gledaitv.fan/power-turk-alternative-live-tv.html"],
@@ -1368,8 +1368,8 @@ ALL_CHANNELS_NOT_SORTED = {
             ],
             "url_hd": "https://www.gledaitv.fan/the-voice-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/the-voice-bg.png",
-            "epg_id": "The.Voice.bg",
-            "epg_source": "BG1",
+            "epg_id": "the-voice",
+            "epg_source": "BGTV",
         },
         "Trt Müzik": {
             "url": ["https://www.gledaitv.fan/trt-muzik-live-tv.html", "https://www.gledaitv.fan/trt-muzik-alternative-live-tv.html"],
@@ -1387,7 +1387,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url_hd": "",
             "image": "https://www.predavatel.com/bg/3/asenovgrad_img/tv-tiankov-folk.png",
             "epg_id": "Тянков Фолк.bg",
-            "epg_source": "GLOBETV2",
+            "epg_source": "OEPG_BG",
         },
         "V2Beat TV": {
             "url": ["https://www.parsatv.com/name=V2Beat-TV#music"],

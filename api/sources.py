@@ -9,18 +9,82 @@ most of the 152 channels in our catalog.
 
 The DLHD catalog (~1,100 international streams) needs far broader coverage, so
 the curated list was widened to 76 feeds. ``US1`` was dropped: it 404s upstream.
+
+Sources that live outside epgshare01 list their URLs in ``SOURCE_URLS`` — and
+each one may list several. The globetvapp/epg GitHub repository, which used
+to serve the Bulgarian HD feeds, was deleted without notice; every source it
+provided now falls back to the Open-EPG mirror of the same files. That is why
+the URLs are a tuple and the downloader tries them in order.
 """
 
-from typing import Iterable, Tuple
+from typing import Dict, Iterable, Tuple
+
+# Sources that aren't plain XMLTV files on epgshare01 — they're generated
+# by scraping a site's own schedule API and rendering it as XMLTV. The
+# value is "module:function"; the function returns gzipped XMLTV bytes.
+#
+#   A1MAXONE — a1.bg's MAX One week schedule, from
+#              https://www.a1.bg/api/maxProgramScheduleData/350
+WEB_SOURCE_GENERATORS: Dict[str, str] = {
+    "A1MAXONE": "a1_schedule:a1_maxone_xmltv",
+    # Тв-Програма.bg — the most complete free Bulgarian guide there is
+    # (89 channels). Scraped per channel per day; see bgtv_schedule.py.
+    "BGTV": "bgtv_schedule:bgtv_xmltv",
+}
+
+# Sources that must NOT take part in fuzzy matching.
+#
+# The scraped feeds publish short display names ("ID", "Канал 4", "AMC")
+# that collide with unrelated catalog channels — the fuzzy matcher scored
+# "MESSATIDA TV" against "ID" at 0.79 and published the wrong schedule.
+# Scraped sources are therefore explicit-mapping-only: a channel gets
+# their schedule by naming the exact slug in tv_channels.py.
+FUZZY_EXCLUDED_SOURCES: frozenset = frozenset({"BGTV", "A1MAXONE"})
+
+# Explicit URLs for sources that don't live on epgshare01. Each is a tuple of
+# fallbacks, tried in order — the first one that downloads wins. Two sources
+# publish the same Bulgarian HD feeds:
+#
+#   globetvapp/epg (GitHub) — the original. Repository deleted, so it 404s.
+#   open-epg.com/files      — the same files, same channel ids, current
+#                              dates, still up.
+SOURCE_URLS: Dict[str, Tuple[str, ...]] = {
+    "GLOBETV1": (
+        "https://raw.githubusercontent.com/globetvapp/epg/main/Bulgaria/bulgaria1.xml.gz",
+        "https://www.open-epg.com/files/bulgaria1.xml.gz",
+    ),
+    "GLOBETV2": (
+        "https://raw.githubusercontent.com/globetvapp/epg/main/Bulgaria/bulgaria2.xml.gz",
+        "https://www.open-epg.com/files/bulgaria2.xml.gz",
+    ),
+    # The same feed as GLOBETV2, but always from Open-EPG — no dead GitHub
+    # URL to try first, and the dates are current so no shifting is needed.
+    "OEPG_BG": (
+        "https://www.open-epg.com/files/bulgaria2.xml.gz",
+    ),
+    "IPTVEPG_BG": (
+        "https://iptv-epg.org/files/epg-bg.xml.gz",
+    ),
+}
 
 # Curated list of source IDs to fetch. Order = priority for matching (later
 # entries still score, but earlier entries are preferred ties).
 SOURCE_IDS: Tuple[str, ...] = (
     # Bulgaria first — best coverage for the catalog (BNT/BTV/Balkanika…).
     "BG1",
-    # Globetvapp/epg - HD variants of Bulgarian channels (BNT 3/4, Planeta HD/Folk, Balkanika, Fen, SKAT, Travel TV, 7/8 TV).
-    # Lives on GitHub, not epgshare01. Source-specific URL is set in url_for() below.
-    "GLOBETV2",
+    # a1.bg's own schedule API — MAX One has no free XMLTV feed anywhere,
+    # so we scrape it. See a1_schedule.py.
+    "A1MAXONE",
+    # Тв-Програма.bg — 89 Bulgarian channels scraped from the site.
+    # Largely overlaps the feeds above, but it is the only source that
+    # carries every Bulgarian channel in Bulgarian, and it keeps working
+    # if one of the XMLTV mirrors disappears. See bgtv_schedule.py.
+    "BGTV",
+    # Open-EPG's Bulgarian HD feed — BNT 3/4, Planeta HD/Folk, Balkanika,
+    # Fen TV, SKAT, Travel TV, 7/8 TV. (Was globetvapp/epg on GitHub; that
+    # repository was deleted, so we now use the Open-EPG copy of the same
+    # files. Same channel ids, and current dates.)
+    "OEPG_BG",
     # iptv-epg.org - Bulgarian feed with Latin channel IDs. Source-specific URL in url_for().
     # Fills E Kids (EKids.bg) which BG1 leaves empty.
     "IPTVEPG_BG",
@@ -117,12 +181,15 @@ SOURCE_IDS: Tuple[str, ...] = (
 
 # Full list — used by ``list-only`` mode or for users who want every source.
 ALL_SOURCE_IDS: Tuple[str, ...] = (
+    "A1MAXONE",
+    "BGTV",
     "AE1", "AL1", "ALJAZEERA1", "ALL_SOURCES1", "AR1", "ASIANTELEVISION1",
     "AT1", "AU1", "AUDACY1", "BA1", "BB1", "BE2", "BEIN1", "BG1", "BR1",
     "BR2", "CA2", "CH1", "CL1", "CN1", "CO1", "CR1", "CY1", "CZ1", "DE1",
     "DELUXEMUSIC1", "DIRECTVSPORTS1", "DISTROTV1", "DK1", "DO1",
     "DRAFTKINGS1", "DUMMY_CHANNELS", "EC1", "EG1", "ES1", "FANDUEL1",
     "FI1", "FR1", "GLOBETV1", "GLOBETV2", "GR1", "HK1", "HR1", "HU1", "ID1",
+    "OEPG_BG",
     "IE1", "IL1", "IN1", "IN2", "IN4", "IPTVEPG_BG", "IT1", "JM1", "JP1",
     "JP2", "KE1", "KR1", "KZ1", "LT1", "LU1", "LV1", "MN1", "MT1",
     "MUSICBOX1", "MX1", "MY1", "NG1", "NL1", "NO1", "NZ1", "PA1", "PE1",
@@ -140,22 +207,33 @@ def filename_for(source_id: str) -> str:
 
 
 def url_for(source_id: str, base: str) -> str:
-    """Full URL to download ``source_id`` from.
+    """Primary URL to download ``source_id`` from.
 
     Most sources live on epgshare01 (``base`` = ``https://epgshare01.online/epgshare01/``).
-    A few third-party feeds (globetvapp/epg, iptv-epg.org) live elsewhere — those
-    have hard-coded URLs here and ignore ``base``.
+    A few third-party feeds live elsewhere — those list their URLs in
+    ``SOURCE_URLS`` and ignore ``base``.
+
+    Web-generated sources (``WEB_SOURCE_GENERATORS``) have no URL at all — they
+    are produced by a scraper, so this is never called for them.
     """
-    # globetvapp/epg — Bulgarian channels in HD variant (Bulgaria folder, two
-    # xml.gz files updated daily on GitHub).
-    if source_id == "GLOBETV2":
-        return "https://raw.githubusercontent.com/globetvapp/epg/main/Bulgaria/bulgaria2.xml.gz"
-    if source_id == "GLOBETV1":
-        return "https://raw.githubusercontent.com/globetvapp/epg/main/Bulgaria/bulgaria1.xml.gz"
-    # iptv-epg.org — per-country XMLTV files, refreshed every few hours.
-    if source_id == "IPTVEPG_BG":
-        return "https://iptv-epg.org/files/epg-bg.xml.gz"
+    urls = SOURCE_URLS.get(source_id)
+    if urls:
+        return urls[0]
     return f"{base}epg_ripper_{source_id}.xml.gz"
+
+
+def fallback_urls_for(source_id: str, base: str) -> Tuple[str, ...]:
+    """Alternate URLs to try if the primary one fails.
+
+    A source can vanish without warning — the globetvapp/epg GitHub repo was
+    deleted outright — so every third-party source lists a fallback. These
+    are tried in order after the primary URL.
+    """
+    urls = SOURCE_URLS.get(source_id)
+    if not urls:
+        return ()
+    fallback = f"{base}epg_ripper_{source_id}.xml.gz"
+    return tuple(u for u in urls[1:] if u != fallback)
 
 
 def curated() -> Iterable[str]:
