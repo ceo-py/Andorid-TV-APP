@@ -10,22 +10,22 @@ ALL_CHANNELS_NOT_SORTED = {
             "url": ["https://www.gledaitv.fan/match-futbol-3-live-tv.html", "https://www.gledaitv.fan/match-futbol-3-alternative-live-tv.html", "https://www.gledaitv.fan/match-futbol-3-hd-live-tv.html"],
             "url_hd": "",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/russia/match-futbol-3-ru.png",
-            "epg_id": "",
-            "epg_source": "",
+            "epg_id": "futbol-3",
+            "epg_source": "MATCHTV",
         },
         "MATCH! Futbol 2": {
             "url": ["https://www.gledaitv.fan/match-futbol-2-alternative-live-tv.html", "https://www.gledaitv.fan/match-futbol-2-live-tv.html", "https://www.gledaitv.fan/match-futbol-2-hd-live-tv.html"],
             "url_hd": "",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/russia/match-futbol-2-ru.png",
-            "epg_id": "",
-            "epg_source": "",
+            "epg_id": "futbol-2",
+            "epg_source": "MATCHTV",
         },
         "MATCH! Futbol 1": {
             "url": ["https://www.gledaitv.fan/match-futbol-1-live-tv.html"],
             "url_hd": "",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/russia/match-futbol-1-ru.png",
-            "epg_id": "",
-            "epg_source": "",
+            "epg_id": "futbol-1",
+            "epg_source": "MATCHTV",
         },
         "Diema Sport": {
             "url": [

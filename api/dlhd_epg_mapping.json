@@ -5462,5 +5462,53 @@
   "programs": 51,
   "display": "KHL.bg",
   "country_match": null
+ },
+ "Match Football 1 Russia": {
+  "epg_id": "futbol-1",
+  "epg_source": "MATCHTV",
+  "score": 1.0,
+  "programs": 0,
+  "display": "futbol-1",
+  "country_match": null
+ },
+ "Match Football 2 Russia": {
+  "epg_id": "futbol-2",
+  "epg_source": "MATCHTV",
+  "score": 1.0,
+  "programs": 0,
+  "display": "futbol-2",
+  "country_match": null
+ },
+ "Match Football 3 Russia": {
+  "epg_id": "futbol-3",
+  "epg_source": "MATCHTV",
+  "score": 1.0,
+  "programs": 0,
+  "display": "futbol-3",
+  "country_match": null
+ },
+ "Match Premier Russia": {
+  "epg_id": "premier",
+  "epg_source": "MATCHTV",
+  "score": 1.0,
+  "programs": 0,
+  "display": "premier",
+  "country_match": null
+ },
+ "Match TV Russia": {
+  "epg_id": "matchtv",
+  "epg_source": "MATCHTV",
+  "score": 1.0,
+  "programs": 0,
+  "display": "matchtv",
+  "country_match": null
+ },
+ "МАТЧ! БОЕЦ Russia": {
+  "epg_id": "boec",
+  "epg_source": "MATCHTV",
+  "score": 1.0,
+  "programs": 0,
+  "display": "boec",
+  "country_match": null
  }
 }

@@ -268,6 +268,7 @@ downstream (matching, merging, the API) is unchanged:
 |---|---|---|
 | `A1MAXONE` | `a1.bg/api/maxProgramScheduleData/350` | MAX One. a1.bg publishes each channel's week as JSON; only the *start* time is given, so the end time is the next programme's start and the last one of the day runs to midnight. |
 | `BGTV` | `tv-programa.bg/tv/<slug>/` | Тв-Програма.bg — 89 Bulgarian channels, the most complete free Bulgarian guide. Times are Bulgarian local (Europe/Sofia), computed by `a1_schedule.sofia_offset()` so we don't depend on `zoneinfo`/`tzdata` being installed. |
+| `MATCHTV` | `matchtv.ru/tvguide/<slug>/` | Матч ТВ and its sports channels — Футбол 1/2/3, Матч Премьер, Страна, Арена, Боец, Игра. No free XMLTV feed carries them. Times are Moscow (UTC+3, no DST since 2014). |
 
 Scraped sources are **explicit-mapping-only** — they never take part in
 fuzzy matching (`sources.FUZZY_EXCLUDED_SOURCES`). Their display names
@@ -276,7 +277,15 @@ the fuzzy matcher scored "MESSATIDA TV" against "ID" at 0.79 and published
 the wrong schedule. A channel gets a scraped source's schedule by naming
 the exact slug in `tv_channels.py` instead.
 
-Both scrapers add roughly 10–12 s to a run.
+All three scrapers add roughly 10–12 s to a run.
+
+#### The date parameter
+
+`matchtv.ru` wants the date as ISO with dashes — `?date=2026-11-06`. The
+compact form (`?date=20261106`) is silently ignored and the current day
+comes back instead. Its guide day runs from early morning past midnight
+into the next day, so the scraper rolls the date forward whenever a
+programme time goes backwards.
 
 ### Stale upstream dates
 
@@ -412,6 +421,7 @@ api/
 ├── dlhd_epg_mapping.json   # Audited name → {epg_id, epg_source} table (683)
 ├── a1_schedule.py          # a1.bg schedule scraper → XMLTV (MAX One)
 ├── bgtv_schedule.py        # tv-programa.bg scraper → XMLTV (89 BG channels)
+├── matchtv_schedule.py     # matchtv.ru scraper → XMLTV (Матч ТВ sports)
 ├── channel_index.py        # On-disk cache of parsed XMLTV channel indexes
 ├── epg_service.py          # Read-side helpers for EPG JSON
 ├── fetch_epg_daily.py      # One-shot fetch + publish

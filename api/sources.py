@@ -30,16 +30,21 @@ WEB_SOURCE_GENERATORS: Dict[str, str] = {
     # Тв-Програма.bg — the most complete free Bulgarian guide there is
     # (89 channels). Scraped per channel per day; see bgtv_schedule.py.
     "BGTV": "bgtv_schedule:bgtv_xmltv",
+    # matchtv.ru — Матч ТВ and its sports channels (Футбол 1/2/3,
+    # Матч Премьер, Страна, Арена, Боец, Игра). No free XMLTV feed
+    # carries them; see matchtv_schedule.py.
+    "MATCHTV": "matchtv_schedule:matchtv_xmltv",
 }
 
 # Sources that must NOT take part in fuzzy matching.
 #
-# The scraped feeds publish short display names ("ID", "Канал 4", "AMC")
-# that collide with unrelated catalog channels — the fuzzy matcher scored
-# "MESSATIDA TV" against "ID" at 0.79 and published the wrong schedule.
-# Scraped sources are therefore explicit-mapping-only: a channel gets
-# their schedule by naming the exact slug in tv_channels.py.
-FUZZY_EXCLUDED_SOURCES: frozenset = frozenset({"BGTV", "A1MAXONE"})
+# The scraped feeds publish short display names ("ID", "Канал 4", "AMC",
+# "Матч ТВ") that collide with unrelated catalog channels — the fuzzy
+# matcher scored "MESSATIDA TV" against "ID" at 0.79 and published the
+# wrong schedule. Scraped sources are therefore explicit-mapping-only:
+# a channel gets their schedule by naming the exact id in tv_channels.py.
+FUZZY_EXCLUDED_SOURCES: frozenset = frozenset(
+    {"BGTV", "A1MAXONE", "MATCHTV"})
 
 # Explicit URLs for sources that don't live on epgshare01. Each is a tuple of
 # fallbacks, tried in order — the first one that downloads wins. Two sources
@@ -80,6 +85,10 @@ SOURCE_IDS: Tuple[str, ...] = (
     # carries every Bulgarian channel in Bulgarian, and it keeps working
     # if one of the XMLTV mirrors disappears. See bgtv_schedule.py.
     "BGTV",
+    # matchtv.ru — Матч ТВ and its sports channels (Футбол 1/2/3,
+    # Матч Премьер, Страна, Арена, Боец, Игра). No free XMLTV feed
+    # carries them. See matchtv_schedule.py.
+    "MATCHTV",
     # Open-EPG's Bulgarian HD feed — BNT 3/4, Planeta HD/Folk, Balkanika,
     # Fen TV, SKAT, Travel TV, 7/8 TV. (Was globetvapp/epg on GitHub; that
     # repository was deleted, so we now use the Open-EPG copy of the same
@@ -183,6 +192,7 @@ SOURCE_IDS: Tuple[str, ...] = (
 ALL_SOURCE_IDS: Tuple[str, ...] = (
     "A1MAXONE",
     "BGTV",
+    "MATCHTV",
     "AE1", "AL1", "ALJAZEERA1", "ALL_SOURCES1", "AR1", "ASIANTELEVISION1",
     "AT1", "AU1", "AUDACY1", "BA1", "BB1", "BE2", "BEIN1", "BG1", "BR1",
     "BR2", "CA2", "CH1", "CL1", "CN1", "CO1", "CR1", "CY1", "CZ1", "DE1",

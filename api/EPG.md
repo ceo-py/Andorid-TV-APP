@@ -716,6 +716,7 @@ result as XMLTV, so everything downstream is unchanged:
 |---|---|
 | `A1MAXONE` | `a1.bg/api/maxProgramScheduleData/350` — MAX One |
 | `BGTV` | `tv-programa.bg/tv/<slug>/` — 89 Bulgarian channels |
+| `MATCHTV` | `matchtv.ru/tvguide/<slug>/` — Матч ТВ, Футбол 1/2/3, Матч Премьер, Страна, Арена, Боец, Игра |
 
 Scraped sources never take part in fuzzy matching
 (`sources.FUZZY_EXCLUDED_SOURCES`): their display names are short
@@ -723,6 +724,13 @@ Scraped sources never take part in fuzzy matching
 matcher scored "MESSATIDA TV" against "ID" at 0.79 and published the
 wrong schedule. A channel gets their schedule by naming the exact slug
 in `tv_channels.py` instead.
+
+**Mатч ТВ was showing the wrong channel entirely.** "MATCH! Futbol 1",
+"Futbol 2" and "Futbol 3" were fuzzy-matched to `БНТ1.bg`, `БНТ2.bg` and
+`T.HD.al` — Bulgarian and Albanian TV — because the trailing digit
+dominated the score. They now point at matchtv.ru and show the actual
+Russian football schedule, and the six DLHD "Match … Russia" channels
+which had no EPG at all are covered too.
 
 **Date shifting.** The `globetvapp/epg` upstream generates its dates
 around Nov 2025, so the standard today+N-day window would filter the
