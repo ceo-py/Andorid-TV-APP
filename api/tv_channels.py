@@ -1464,6 +1464,223 @@ ALL_CHANNELS_NOT_SORTED = {
             "epg_id": "NOW.70s.uk",
             "epg_source": "UK1",
         },
+            "Stingray Classic Rock": {
+      "url": ["https://freetv.studio/channel/StingrayClassicRock.ca"],
+      "url_hd": "",
+      "image": "https://i.imgur.com/FBgu8yB.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "Rock TV Macedonia": {
+      "url": ["https://freetv.studio/channel/RockTV.mk"],
+      "url_hd": "",
+      "image": "https://i.imgur.com/Y9miDQo.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "Eska Rock TV": {
+      "url": ["https://freetv.studio/channel/EskaRockTV.pl"],
+      "url_hd": "",
+      "image": "https://i.imgur.com/o0Fg19Q.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "BRIDGE Rock": {
+      "url": ["https://freetv.studio/channel/BRIDGERock.ru"],
+      "url_hd": "",
+      "image": "https://i.imgur.com/MHuwct2.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "Vevo Retro Rock": {
+      "url": ["https://freetv.studio/channel/VevoRetroRock.us"],
+      "url_hd": "",
+      "image": "https://i.imgur.com/H1Aap4E.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "AXS TV": {
+      "url": ["https://freetv.studio/channel/AXSTV.us"],
+      "url_hd": "",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/AXS_TV_logo.svg/960px-AXS_TV_logo.svg.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "VH1": {
+      "url": ["https://freetv.studio/channel/VH1.us"],
+      "url_hd": "",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/VH1_logonew.svg/960px-VH1_logonew.svg.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "Euro Indie Music Chart TV": {
+      "url": ["https://freetv.studio/channel/EuroIndieMusicChartTV.it"],
+      "url_hd": "",
+      "image": "https://i.imgur.com/lF0iofX.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "ON FM": {
+      "url": ["https://freetv.studio/channel/ONFM.pt"],
+      "url_hd": "",
+      "image": "https://onfmwordpressfiles.ams3.digitaloceanspaces.com/wp-content/uploads/2023/03/17130121/logo-on-fm.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "Eska TV Extra": {
+      "url": ["https://freetv.studio/channel/EskaTVExtra.pl"],
+      "url_hd": "",
+      "image": "https://i.imgur.com/pZAFshQ.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "Retroclub": {
+      "url": ["https://freetv.studio/channel/Retroclub.ar"],
+      "url_hd": "",
+      "image": "https://i.ibb.co/5ZpmjN4/retroclub.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "Radio Zona 90.3": {
+      "url": ["https://freetv.studio/channel/RadioZona903.cl"],
+      "url_hd": "",
+      "image": "https://cdn.m3u.cl/logo/1629_Radio_Zona_90_3.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "Music Box Classic": {
+      "url": ["https://freetv.studio/channel/MusicBoxClassic.cz"],
+      "url_hd": "",
+      "image": "https://musicboxclassic.com/music_box_classic_logo.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "Stingray Jukebox Oldies": {
+      "url": ["https://freetv.studio/channel/StingrayJukeboxOldies.ca"],
+      "url_hd": "",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "Pluto TV Classic TV Variety": {
+      "url": ["https://freetv.studio/channel/PlutoTVClassicTVVariety.us"],
+      "url_hd": "",
+      "image": "https://images.pluto.tv/channels/68d25c623175a2780d051d3a/colorLogoPNG_1758809678864.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "Rotana Classic": {
+      "url": ["https://freetv.studio/channel/RotanaClassic.sa"],
+      "url_hd": "",
+      "image": "https://i.imgur.com/pMMUvkt.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "Becker": {
+      "url": ["https://freetv.studio/channel/Becker.se"],
+      "url_hd": "",
+      "image": "https://images.pluto.tv/channels/672e157d7d5da5000812872d/colorLogoPNG-1731073515797.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "Nostalgia RU": {
+      "url": ["https://freetv.studio/channel/Nostalgia.ru"],
+      "url_hd": "",
+      "image": "https://i.imgur.com/YBdBc0J.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "Retro RU": {
+      "url": ["https://freetv.studio/channel/Retro.ru"],
+      "url_hd": "",
+      "image": "https://xml-epgservice.cdnvideo.ru/EPGService/hs/xmldata/852f4b92-cae5-463e-aad6-cd8844c5a49/logo/69.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "Bollywood Classic": {
+      "url": ["https://freetv.studio/channel/BollywoodClassic.ro"],
+      "url_hd": "",
+      "image": "https://i.imgur.com/ugPo6ca.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "Stingray Flashback 70's": {
+      "url": ["https://freetv.studio/channel/StingrayFlashback70s.ca"],
+      "url_hd": "",
+      "image": "https://i.imgur.com/jf5C9QF.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "That's 70s": {
+      "url": ["https://freetv.studio/channel/Thats70s.uk"],
+      "url_hd": "",
+      "image": "https://static.wikia.nocookie.net/logopedia/images/6/68/That%27s_70s_2023.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "Vevo '70s": {
+      "url": ["https://freetv.studio/channel/Vevo70s.us"],
+      "url_hd": "",
+      "image": "https://images.pluto.tv/channels/5f32f26bcd8aea00071240e5/featuredImage.jpg",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "Stingray Remember the 80s": {
+      "url": ["https://freetv.studio/channel/StingrayRememberthe80s.ca"],
+      "url_hd": "",
+      "image": "https://i.imgur.com/duwc8E8.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "Stingray Everything '80s": {
+      "url": ["https://freetv.studio/channel/StingrayEverything80s.ca"],
+      "url_hd": "",
+      "image": "https://i.imgur.com/6E3wYrb.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "That's 80s": {
+      "url": ["https://freetv.studio/channel/Thats80s.uk"],
+      "url_hd": "",
+      "image": "https://static.wikia.nocookie.net/logopedia/images/6/68/That%27s_70s_2023.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "Vevo '80s": {
+      "url": ["https://freetv.studio/channel/Vevo80s.us"],
+      "url_hd": "",
+      "image": "https://images.pluto.tv/channels/5fd7b8bf927e090007685853/featuredImage.jpg",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "Stingray Hit List": {
+      "url": ["https://freetv.studio/channel/StingrayHitList.ca"],
+      "url_hd": "",
+      "image": "https://i.imgur.com/lgpIwId.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "Stingray Nothin' But 90s": {
+      "url": ["https://freetv.studio/channel/StingrayNothinBut90s.ca"],
+      "url_hd": "",
+      "image": "https://i.imgur.com/Tq3I0po.png",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "Vevo '90s": {
+      "url": ["https://freetv.studio/channel/Vevo90s.us"],
+      "url_hd": "",
+      "image": "https://images.pluto.tv/channels/5fd7bb1f86d94a000796e2c2/featuredImage.jpg",
+      "epg_id": "",
+      "epg_source": ""
+    },
+    "Stingray Greatest Hits": {
+      "url": ["https://freetv.studio/channel/StingrayGreatestHits.ca"],
+      "url_hd": "",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",
+      "epg_id": "",
+      "epg_source": ""
+    }
     },
 }
 
