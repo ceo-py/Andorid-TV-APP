@@ -32,7 +32,7 @@ ALL_CHANNELS_NOT_SORTED = {
                 "https://www.gledaitv.fan/diema-sport-live-tv.html",
                 "https://www.gledaitv.fan/diema-sport-alternative-live-tv.html",
                 "https://www.gledaitv.live/watch-tv/13/diema-sport-online",
-                "https://www.seirsanduk.online/?id=hd-diema-sport-hd&pass=&hash=",
+                "https://seirsanduk.us/diema-sport-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/diema-sport-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/diema-sport-hd-bg.png",
@@ -44,7 +44,7 @@ ALL_CHANNELS_NOT_SORTED = {
                 "https://www.gledaitv.fan/diema-sport-2-alternative-live-tv.html",
                 "https://www.gledaitv.fan/diema-sport-2-live-tv.html",
                 "https://www.gledaitv.live/watch-tv/12/diema-sport-2-online",
-                "https://www.seirsanduk.online/?id=hd-diema-sport-2-hd&pass=&hash=",
+                "https://seirsanduk.us/diema-sport-2-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/diema-sport-2-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/diema-sport2-hd-bg.png",
@@ -56,7 +56,7 @@ ALL_CHANNELS_NOT_SORTED = {
                 "https://www.gledaitv.fan/diema-sport-3-alternative-live-tv.html",
                 "https://www.gledaitv.fan/diema-sport-3-live-tv.html",
                 "https://www.gledaitv.live/watch-tv/38/diema-sport-3-online",
-                "https://www.seirsanduk.online/?id=hd-diema-sport-3-hd&pass=&hash=",
+                "https://seirsanduk.us/diema-sport-3-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/diema-sport-3-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/diema-sport3-hd-bg.png",
@@ -68,7 +68,7 @@ ALL_CHANNELS_NOT_SORTED = {
                 "https://www.gledaitv.fan/eurosport-1-bg-alternative-live-tv.html",
                 "https://www.gledaitv.fan/eurosport-1-bg-live-tv.html",
                 "https://www.gledaitv.live/watch-tv/33/eurosport-1-online",
-                "https://www.seirsanduk.online/?id=hd-eurosport-1-hd&pass=&hash=",
+                "https://seirsanduk.us/eurosport-1-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/eurosport-1-bg-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/romania/eurosport-1-ro.png",
@@ -80,7 +80,7 @@ ALL_CHANNELS_NOT_SORTED = {
                 "https://www.gledaitv.fan/eurosport-2-bg-alternative-live-tv.html",
                 "https://www.gledaitv.fan/eurosport-2-bg-live-tv.html",
                 "https://www.gledaitv.live/watch-tv/34/eurosport-2-online",
-                "https://www.seirsanduk.online/?id=hd-eurosport-2-hd&pass=&hash=",
+                "https://seirsanduk.us/eurosport-2-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/eurosport-2-bg-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/romania/eurosport-2-ro.png",
@@ -89,7 +89,7 @@ ALL_CHANNELS_NOT_SORTED = {
         },
         "Max One": {
             "url": [
-                "https://www.seirsanduk.online/?id=hd-max-one-hd&pass=&hash=",
+                "https://seirsanduk.us/max-one-hd-online",
             ],
             "url_hd": "",
             "image": "https://www.predavatel.com/bg/tv/cable-sat_img/max-one.png",
@@ -101,7 +101,7 @@ ALL_CHANNELS_NOT_SORTED = {
                 "https://www.gledaitv.fan/max-sport-1-alternative-live-tv.html",
                 "https://www.gledaitv.fan/max-sport-1-live-tv.html",
                 "https://www.gledaitv.live/watch-tv/9/max-sport-bg-1-online",
-                "https://www.seirsanduk.online/?id=hd-max-sport-1-hd&pass=&hash=",
+                "https://seirsanduk.us/max-sport-1-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/max-sport-1-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/max-sport-1-bg.png",
@@ -112,7 +112,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url": ["https://www.gledaitv.fan/max-sport-2-alternative-live-tv.html",
                     "https://www.gledaitv.fan/max-sport-2-live-tv.html",
                     "https://www.gledaitv.live/watch-tv/10/max-sport-2-bg-online",
-                    "https://www.seirsanduk.online/?id=hd-max-sport-2-hd&pass=&hash=",
+                    "https://seirsanduk.us/max-sport-2-hd-online",
                     ],
             "url_hd": "https://www.gledaitv.fan/max-sport-2-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/max-sport-2-bg.png",
@@ -124,7 +124,7 @@ ALL_CHANNELS_NOT_SORTED = {
                 "https://www.gledaitv.fan/max-sport-3-alternative-live-tv.html",
                 "https://www.gledaitv.fan/max-sport-3-live-tv.html",
                 "https://www.gledaitv.live/watch-tv/11/max-sport-3-bg-online",
-                "https://www.seirsanduk.online/?id=hd-max-sport-3-hd&pass=&hash=",
+                "https://seirsanduk.us/max-sport-3-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/max-sport-3-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/max-sport-3-bg.png",
@@ -136,7 +136,7 @@ ALL_CHANNELS_NOT_SORTED = {
                 "https://www.gledaitv.fan/max-sport-4-alternative-live-tv.html",
                 "https://www.gledaitv.fan/max-sport-4-live-tv.html",
                 "https://www.gledaitv.live/watch-tv/65/max-sport-4-bg-online",
-                "https://www.seirsanduk.online/?id=hd-max-sport-4-hd&pass=&hash=",
+                "https://seirsanduk.us/max-sport-4-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/max-sport-4-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/max-sport-4-bg.png",
@@ -148,7 +148,7 @@ ALL_CHANNELS_NOT_SORTED = {
                 "https://www.gledaitv.fan/nova-sport-live-tv.html",
                 "https://www.gledaitv.fan/nova-sport-alternative-live-tv.html",
                 "https://www.gledaitv.live/watch-tv/32/nova-sport-online",
-                "https://www.seirsanduk.online/?id=hd-nova-sport-hd&pass=&hash=",
+                "https://seirsanduk.us/nova-sport-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/nova-sport-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/nova-sport-bg.png",
@@ -160,7 +160,7 @@ ALL_CHANNELS_NOT_SORTED = {
                 "https://www.gledaitv.fan/ring-bg-alternative-live-tv.html",
                 "https://www.gledaitv.fan/ring-bg-live-tv.html",
                 "https://www.gledaitv.live/watch-tv/31/ring-bg-online",
-                "https://www.seirsanduk.online/?id=hd-ring-bg-hd&pass=&hash=",
+                "https://seirsanduk.us/ring-bg-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/ring-bg-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/ring-bg.png",
@@ -286,7 +286,7 @@ ALL_CHANNELS_NOT_SORTED = {
                 "https://www.gledaitv.fan/axn-live-tv.html",
                 "https://www.gledaitv.fan/axn-alternative-live-tv.html",
                 "https://www.gledaitv.live/watch-tv/59/axn-online",
-                "https://www.seirsanduk.online/?id=axn&pass=&hash=",
+                "https://seirsanduk.us/axn-online",
             ],
             "url_hd": "https://www.gledaitv.fan/axn-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/serbia/axn-rs.png",
@@ -295,7 +295,7 @@ ALL_CHANNELS_NOT_SORTED = {
         },
         "AXN Black": {
             "url": [
-                "https://www.seirsanduk.online/?id=axn-black&pass=&hash=",
+                "https://seirsanduk.us/axn-black-online",
             ],
             "url_hd": "",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/romania/axn-black-ro.png",
@@ -304,7 +304,7 @@ ALL_CHANNELS_NOT_SORTED = {
         },
         "AXN White": {
             "url": [
-                "https://www.seirsanduk.online/?id=axn-white&pass=&hash=",
+                "https://seirsanduk.us/axn-white-online",
             ],
             "url_hd": "",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/romania/axn-white-ro.png",
@@ -313,10 +313,10 @@ ALL_CHANNELS_NOT_SORTED = {
         },
         "bTV Action": {
             "url": [
-                "https://www.gledaitv.fan/btv-action-live-tv.html", 
+                "https://www.gledaitv.fan/btv-action-live-tv.html",
                 "https://www.gledaitv.fan/btv-action-alternative-live-tv.html",
-                "https://www.seirsanduk.online/?id=hd-btv-action-hd&pass=&hash=",
-                ],
+                "https://seirsanduk.us/btv-action-hd-online",
+            ],
             "url_hd": "https://www.gledaitv.fan/btv-action-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/btv-action-bg.png",
             "epg_id": "bTV.Action.bg",
@@ -324,10 +324,10 @@ ALL_CHANNELS_NOT_SORTED = {
         },
         "bTV Cinema": {
             "url": [
-                "https://www.gledaitv.fan/btv-cinema-live-tv.html", 
+                "https://www.gledaitv.fan/btv-cinema-live-tv.html",
                 "https://www.gledaitv.fan/btv-cinema-alternative-live-tv.html",
-                "https://www.seirsanduk.online/?id=btv-cinema&pass=&hash=",
-                    ],
+                "https://seirsanduk.us/btv-cinema-online",
+            ],
             "url_hd": "https://www.gledaitv.fan/btv-cinema-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/btv-cinema-bg.png",
             "epg_id": "bTV.Cinema.bg",
@@ -335,10 +335,10 @@ ALL_CHANNELS_NOT_SORTED = {
         },
         "bTV Comedy": {
             "url": [
-                "https://www.gledaitv.fan/btv-comedy-live-tv.html", 
+                "https://www.gledaitv.fan/btv-comedy-live-tv.html",
                 "https://www.gledaitv.fan/btv-comedy-alternative-live-tv.html",
-                "https://www.seirsanduk.online/?id=hd-btv-comedy-hd&pass=&hash=",
-                    ],
+                "https://seirsanduk.us/btv-comedy-hd-online",
+            ],
             "url_hd": "https://www.gledaitv.fan/btv-comedy-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/btv-comedy-bg.png",
             "epg_id": "bTV.Comedy.bg",
@@ -348,7 +348,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url": [
                 "https://www.gledaitv.fan/btv-lady-live-tv.html",
                 "https://www.gledaitv.fan/btv-lady-alternative-live-tv.html",
-                "https://www.seirsanduk.online/?id=btv-story&pass=&hash=",
+                "https://seirsanduk.us/btv-story-online",
             ],
             "url_hd": "https://www.gledaitv.fan/btv-lady-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/btv-lady-bg.png",
@@ -360,7 +360,7 @@ ALL_CHANNELS_NOT_SORTED = {
                 "https://www.gledaitv.fan/diema-live-tv.html",
                 "https://www.gledaitv.fan/diema-alternative-live-tv.html",
                 "https://www.gledaitv.live/watch-tv/52/diema-online",
-                "https://www.seirsanduk.online/?id=hd-diema-hd&pass=&hash=",
+                "https://seirsanduk.us/diema-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/diema-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/diema-bg.png",
@@ -372,7 +372,7 @@ ALL_CHANNELS_NOT_SORTED = {
                 "https://www.gledaitv.fan/diema-family-live-tv.html",
                 "https://www.gledaitv.fan/diema-family-alternative-live-tv.html",
                 "https://www.gledaitv.live/watch-tv/51/diema-family-online",
-                "https://www.seirsanduk.online/?id=hd-diema-family-hd&pass=&hash=",
+                "https://seirsanduk.us/diema-family-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/diema-family-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/diema-family-bg.png",
@@ -384,7 +384,7 @@ ALL_CHANNELS_NOT_SORTED = {
                 "https://www.gledaitv.fan/epic-drama-live-tv.html",
                 "https://www.gledaitv.fan/epic-drama-alternative-live-tv.html",
                 "https://www.gledaitv.live/watch-tv/75/epic-drama-online",
-                "https://www.seirsanduk.online/?id=hd-epic-drama-hd&pass=&hash=",
+                "https://seirsanduk.us/epic-drama-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/epic-drama-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/serbia/epic-drama-rs.png",
@@ -414,7 +414,7 @@ ALL_CHANNELS_NOT_SORTED = {
         },
         "ID Xtra": {
             "url": [
-                "https://www.seirsanduk.online/?id=hd-id-xtra-hd&pass=&hash=",
+                "https://seirsanduk.us/id-xtra-hd-online",
             ],
             "url_hd": "",
             "image": "https://ngimg.siol.tv/sioltv/logo/color/discidx.png?height=60",
@@ -426,7 +426,7 @@ ALL_CHANNELS_NOT_SORTED = {
                 "https://www.gledaitv.fan/kino-nova-live-tv.html",
                 "https://www.gledaitv.fan/kino-nova-alternative-live-tv.html",
                 "https://www.gledaitv.live/watch-tv/44/kino-nova-online",
-                "https://www.seirsanduk.online/?id=hd-kino-nova-hd&pass=&hash=",
+                "https://seirsanduk.us/kino-nova-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/kino-nova-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/kino-nova-bg.png",
@@ -444,7 +444,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url": [
                 "https://www.gledaitv.fan/star-channel-alternative-live-tv.html",
                 "https://www.gledaitv.fan/star-channel-live-tv.html",
-                "https://www.seirsanduk.online/?id=hd-star-channel-hd&pass=&hash=",
+                "https://seirsanduk.us/star-channel-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/star-channel-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/star-channel-bg.png",
@@ -455,7 +455,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url": [
                 "https://www.gledaitv.fan/star-crime-alternative-live-tv.html",
                 "https://www.gledaitv.fan/star-crime-live-tv.html",
-                "https://www.seirsanduk.online/?id=hd-star-crime-hd&pass=&hash=",
+                "https://seirsanduk.us/star-crime-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/star-crime-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/star-crime-bg.png",
@@ -467,18 +467,39 @@ ALL_CHANNELS_NOT_SORTED = {
                 "https://www.gledaitv.fan/star-tv-live-tv.html",
                 "https://www.gledaitv.fan/star-life-alternative-live-tv.html",
                 "https://www.gledaitv.live/watch-tv/46/fox-life-online",
-                "https://www.seirsanduk.online/?id=hd-star-life-hd&pass=&hash=",
+                "https://seirsanduk.us/star-life-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/star-life-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/star-life-bg.png",
             "epg_id": "StarLife.bg",
             "epg_source": "BG1",
         },
+        "AXS TV": {
+            "url": ["https://freetv.studio/channel/AXSTV.us"],
+            "url_hd": "",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/AXS_TV_logo.svg/960px-AXS_TV_logo.svg.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "Becker": {
+            "url": ["https://freetv.studio/channel/Becker.se"],
+            "url_hd": "",
+            "image": "https://images.pluto.tv/channels/672e157d7d5da5000812872d/colorLogoPNG-1731073515797.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "Bollywood Classic": {
+            "url": ["https://freetv.studio/channel/BollywoodClassic.ro"],
+            "url_hd": "",
+            "image": "https://i.imgur.com/ugPo6ca.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
     },
     "Science": {
         "Food Network": {
             "url": [
-                "https://www.seirsanduk.online/?id=hd-food-network-hd&pass=&hash=",
+                "https://seirsanduk.us/food-network-hd-online",
             ],
             "url_hd": "",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/united-states/food-network-us.png",
@@ -496,7 +517,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url": [
                 "https://www.gledaitv.fan/discovery-channel-alternative-live-tv.html",
                 "https://www.gledaitv.fan/discovery-channel-live-tv.html",
-                "https://www.seirsanduk.online/?id=hd-discovery-channel-hd&pass=&hash=",
+                "https://seirsanduk.us/discovery-channel-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/discovery-channel-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/united-states/discovery-channel-us.png",
@@ -539,7 +560,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url": [
                 "https://www.gledaitv.fan/nat-geo-wild-live-tv.html",
                 "https://www.gledaitv.fan/nat-geo-wild-alternative-live-tv.html",
-                "https://www.seirsanduk.online/?id=hd-nat-geo-hd&pass=&hash=",
+                "https://seirsanduk.us/nat-geo-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/nat-geo-wild-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/united-states/nat-geo-wild-us.png",
@@ -550,9 +571,9 @@ ALL_CHANNELS_NOT_SORTED = {
             "url": [
                 "https://www.gledaitv.fan/national-geographic-live-tv.html",
                 "https://www.gledaitv.fan/national-geographic-alternative-live-tv.html",
-                "https://www.seirsanduk.online/?player=11&id=hd-nat-geo-hd&pass=",
-                "https://www.seirsanduk.online/?player=12&id=hd-nat-geo-hd&pass=",
-                "https://www.seirsanduk.online/?player=13&id=hd-nat-geo-hd&pass=",
+                "https://seirsanduk.us/nat-geo-hd-online?player=11",
+                "https://seirsanduk.us/nat-geo-hd-online?player=12",
+                "https://seirsanduk.us/nat-geo-hd-online?player=13",
             ],
             "url_hd": "https://www.gledaitv.fan/national-geographic-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/united-states/national-geographic-us.png",
@@ -563,7 +584,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url": [
                 "https://www.gledaitv.fan/tlc-live-tv.html",
                 "https://www.gledaitv.fan/tlc-alternative-live-tv.html",
-                "https://www.seirsanduk.online/?id=tlc&pass=&hash=",
+                "https://seirsanduk.us/tlc-online",
             ],
             "url_hd": "https://www.gledaitv.fan/tlc-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/international/tlc-int.png",
@@ -581,7 +602,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url": [
                 "https://www.gledaitv.fan/viasat-explore-live-tv.html",
                 "https://www.gledaitv.fan/viasat-explore-alternative-live-tv.html",
-                "https://www.seirsanduk.online/?id=hd-viasat-explore-hd&pass=&hash=",
+                "https://seirsanduk.us/viasat-explore-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/viasat-explore-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/romania/viasat-explore-ro.png",
@@ -623,7 +644,7 @@ ALL_CHANNELS_NOT_SORTED = {
         },
         "EuroNews Bulgaria": {
             "url": [
-                "https://www.seirsanduk.online/?id=hd-euronews-bulgaria-hd&pass=&hash=",
+                "https://seirsanduk.us/euronews-bulgaria-hd-online",
             ],
             "url_hd": "",
             "image": "https://www.predavatel.com/bg/tv/cable-sat_img/euronews.svg",
@@ -632,7 +653,7 @@ ALL_CHANNELS_NOT_SORTED = {
         },
         "Nova News": {
             "url": [
-                "https://www.seirsanduk.online/?id=hd-nova-news-hd&pass=&hash=",
+                "https://seirsanduk.us/nova-news-hd-online",
             ],
             "url_hd": "",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/nova-news-bg.png",
@@ -641,7 +662,7 @@ ALL_CHANNELS_NOT_SORTED = {
         },
         "Kanal 3": {
             "url": [
-                "https://www.seirsanduk.online/?id=kanal-3&pass=&hash=",
+                "https://seirsanduk.us/kanal-3-online",
             ],
             "url_hd": "",
             "image": "https://www.predavatel.com/bg/6/dobrich_img/tv-kanal3.png",
@@ -653,7 +674,7 @@ ALL_CHANNELS_NOT_SORTED = {
                 "https://www.gledaitv.fan/bnt-1-live-tv.html",
                 "https://www.gledaitv.fan/bnt-1-alternative-live-tv.html",
                 "https://tv.bnt.bg/bnt1",
-                "https://www.seirsanduk.online/?id=hd-bnt-1-hd&pass=&hash=",
+                "https://seirsanduk.us/bnt-1-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/bnt-1-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/bnt-1-bg.png",
@@ -665,7 +686,7 @@ ALL_CHANNELS_NOT_SORTED = {
                 "https://www.gledaitv.fan/bnt-2-live-tv.html",
                 "https://www.gledaitv.fan/bnt-2-alternative-live-tv.html",
                 "https://tv.bnt.bg/bnt2",
-                "https://www.seirsanduk.online/?id=bnt-2&pass=&hash=",
+                "https://seirsanduk.us/bnt-2-online",
             ],
             "url_hd": "https://www.gledaitv.fan/bnt-2-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/bnt-2-bg.png",
@@ -677,7 +698,7 @@ ALL_CHANNELS_NOT_SORTED = {
                 "https://www.gledaitv.fan/bnt-3-live-tv.html",
                 "https://www.gledaitv.fan/bnt-3-alternative-live-tv.html",
                 "https://tv.bnt.bg/bnt3",
-                "https://www.seirsanduk.online/?id=hd-bnt-3-hd&pass=&hash=",
+                "https://seirsanduk.us/bnt-3-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/bnt-3-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/bnt-3-bg.png",
@@ -689,7 +710,7 @@ ALL_CHANNELS_NOT_SORTED = {
                 "https://www.gledaitv.fan/bnt-4-live-tv.html",
                 "https://www.gledaitv.fan/bnt-4-alternative-live-tv.html",
                 "https://tv.bnt.bg/bnt4",
-                "https://www.seirsanduk.online/?id=bnt-4&pass=&hash=",
+                "https://seirsanduk.us/bnt-4-online",
             ],
             "url_hd": "https://www.gledaitv.fan/bnt-4-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/bnt-4-bg.png",
@@ -701,7 +722,7 @@ ALL_CHANNELS_NOT_SORTED = {
                 "https://www.gledaitv.fan/btv-live-tv.html",
                 "https://www.gledaitv.fan/btv-alternative-live-tv.html",
                 "https://btvplus.bg/live/",
-                "https://www.seirsanduk.online/?id=hd-btv-hd&pass=&hash=",
+                "https://seirsanduk.us/btv-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/btv-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/btv-bg.png",
@@ -710,7 +731,7 @@ ALL_CHANNELS_NOT_SORTED = {
         },
         "BLOOMBERG TV": {
             "url": [
-                "https://www.seirsanduk.online/?id=bloomberg-tv&pass=&hash=",
+                "https://seirsanduk.us/bloomberg-tv-online",
             ],
             "url_hd": "https://www.bloombergtv.bg/video",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/bloomberg-tv-bulgaria-bg.png",
@@ -719,7 +740,7 @@ ALL_CHANNELS_NOT_SORTED = {
         },
         "VTK": {
             "url": [
-                "https://www.seirsanduk.online/?id=vtk&pass=&hash=",
+                "https://seirsanduk.us/vtk-online",
             ],
             "url_hd": "",
             "image": "https://www.predavatel.com/bg/tv/cable-sat_img/vtk.svg",
@@ -728,7 +749,7 @@ ALL_CHANNELS_NOT_SORTED = {
         },
         "SKAT": {
             "url": [
-                "https://www.seirsanduk.online/?id=skat&pass=&hash=",
+                "https://seirsanduk.us/skat-online",
             ],
             "url_hd": "",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/skat-bg.png",
@@ -747,7 +768,7 @@ ALL_CHANNELS_NOT_SORTED = {
         "Evrokom": {
             "url": [
                 "https://eurocom.bg/live",
-                "https://www.seirsanduk.online/?id=evrokom&pass=&hash=",
+                "https://seirsanduk.us/evrokom-online",
             ],
             "url_hd": "",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/evrokom-bg.png",
@@ -759,7 +780,7 @@ ALL_CHANNELS_NOT_SORTED = {
                 "https://www.gledaitv.fan/nova-live-tv.html",
                 "https://www.gledaitv.fan/nova-alternative-live-tv.html",
                 "https://nova.bg/live",
-                "https://www.seirsanduk.online/?id=hd-nova-tv-hd&pass=&hash=",
+                "https://seirsanduk.us/nova-tv-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/nova-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/nova-bg.png",
@@ -772,7 +793,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url": [
                 "https://www.gledaitv.fan/cartoon-network-live-tv.html",
                 "https://www.gledaitv.fan/cartoon-network-alternative-live-tv.html",
-                "https://www.seirsanduk.online/?id=cartoon-network&pass=&hash=",
+                "https://seirsanduk.us/cartoon-network-online",
             ],
             "url_hd": "https://www.gledaitv.fan/cartoon-network-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/united-states/cartoon-network-us.png",
@@ -781,7 +802,7 @@ ALL_CHANNELS_NOT_SORTED = {
         },
         "E Kids": {
             "url": [
-                "https://www.seirsanduk.online/?id=e-kids&pass=&hash=",
+                "https://seirsanduk.us/e-kids-online",
             ],
             "url_hd": "",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/ekids-bg.png",
@@ -801,7 +822,7 @@ ALL_CHANNELS_NOT_SORTED = {
         "Disney Channel": {
             "url": ["https://www.gledaitv.fan/disney-channel-live-tv.html",
                     "https://www.gledaitv.fan/disney-channel-alternative-live-tv.html",
-                    "https://www.seirsanduk.online/?id=disney-channel&pass=&hash=",
+                    "https://seirsanduk.us/disney-channel-online",
                     ],
             "url_hd": "https://www.gledaitv.fan/disney-channel-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/united-states/disney-channel-us.png",
@@ -812,7 +833,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url": [
                 "https://www.gledaitv.fan/nick-jr-live-tv.html",
                 "https://www.gledaitv.fan/nick-jr-alternative-live-tv.html",
-                "https://www.seirsanduk.online/?id=nick-jr&pass=&hash=",
+                "https://seirsanduk.us/nick-jr-online",
             ],
             "url_hd": "https://www.gledaitv.fan/nick-jr-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/united-states/nick-jr-us.png",
@@ -823,7 +844,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url": [
                 "https://www.gledaitv.fan/nick-toons-live-tv.html",
                 "https://www.gledaitv.fan/nick-toons-alternative-live-tv.html",
-                "https://www.seirsanduk.online/?id=nicktoons&pass=&hash=",
+                "https://seirsanduk.us/nicktoons-online",
             ],
             "url_hd": "https://www.gledaitv.fan/nick-toons-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/united-states/nick-toons-us.png",
@@ -834,7 +855,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url": [
                 "https://www.gledaitv.fan/nickelodeon-live-tv.html",
                 "https://www.gledaitv.fan/nickelodeon-alternative-live-tv.html",
-                "https://www.seirsanduk.online/?id=nickelodeon&pass=&hash=",
+                "https://seirsanduk.us/nickelodeon-online",
             ],
             "url_hd": "https://www.gledaitv.fan/nickelodeon-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/united-states/nickelodeon-us.png",
@@ -856,7 +877,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url": [
                 "https://www.gledaitv.fan/24-kitchen-live-tv.html",
                 "https://www.gledaitv.fan/24-kitchen-alternative-live-tv.html",
-                "https://www.seirsanduk.online/?id=hd-24-kitchen-hd&pass=&hash=",
+                "https://seirsanduk.us/24-kitchen-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/24-kitchen-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/24-kitchen-bg.png",
@@ -873,7 +894,7 @@ ALL_CHANNELS_NOT_SORTED = {
         "Bulgaria ON AIR": {
             "url": ["https://www.gledaitv.fan/bulgaria-on-air-live-tv.html",
                     "https://www.gledaitv.fan/bulgaria-on-air-alternative-live-tv.html",
-                    "https://www.seirsanduk.online/?id=bulgaria-on-air&pass=&hash=",
+                    "https://seirsanduk.us/bulgaria-on-air-online",
                     ],
             "url_hd": "https://www.gledaitv.fan/bulgaria-on-air-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/bulgaria-on-air-bg.png",
@@ -892,7 +913,7 @@ ALL_CHANNELS_NOT_SORTED = {
         "Code Fashion": {
             "url": ["https://www.gledaitv.fan/code-fashion-live-tv.html",
                     "https://www.gledaitv.fan/code-fashion-alternative-live-tv.html",
-                    "https://www.seirsanduk.online/?id=hd-code-fashion-tv-hd&pass=&hash=",
+                    "https://seirsanduk.us/code-fashion-tv-hd-online",
                     ],
             "url_hd": "https://www.gledaitv.fan/code-fashion-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/code-fashion-bg.png",
@@ -947,7 +968,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url": [
                 "https://www.gledaitv.fan/travel-channel-live-tv.html",
                 "https://www.gledaitv.fan/travel-channel-alternative-live-tv.html",
-                "https://www.seirsanduk.online/?id=hd-travel-channel-hd&pass=&hash=",
+                "https://seirsanduk.us/travel-channel-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/travel-channel-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/international/travel-channel-int.png",
@@ -956,9 +977,9 @@ ALL_CHANNELS_NOT_SORTED = {
         },
         "Travel TV": {
             "url": [
-                "https://www.seirsanduk.online/?player=11&id=travel-tv&pass=",
-                "https://www.seirsanduk.online/?player=12&id=travel-tv&pass=",
-                "https://www.seirsanduk.online/?player=13&id=travel-tv&pass="
+                "https://seirsanduk.us/travel-tv-online?player=11",
+                "https://seirsanduk.us/travel-tv-online?player=12",
+                "https://seirsanduk.us/travel-tv-online?player=13"
             ],
             "url_hd": "",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/travel-tv-bg.png",
@@ -1144,7 +1165,7 @@ ALL_CHANNELS_NOT_SORTED = {
         },
         "Rodina Tv": {
             "url": [
-                "https://www.seirsanduk.online/?id=rodina-tv&pass=&hash=",
+                "https://seirsanduk.us/rodina-tv-online",
             ],
             "url_hd": "",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/tv-rodina-bg.png",
@@ -1155,7 +1176,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url": [
                 "https://www.gledaitv.fan/dstv-live-tv.html",
                 "https://www.gledaitv.fan/dstv-alternative-live-tv.html",
-                "https://www.seirsanduk.online/?id=dstv&pass=&hash=",
+                "https://seirsanduk.us/dstv-online",
             ],
             "url_hd": "https://www.gledaitv.fan/dstv-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/dstv-bg.png",
@@ -1167,7 +1188,7 @@ ALL_CHANNELS_NOT_SORTED = {
                 "https://www.gledaitv.fan/city-tv-live-tv.html",
                 "https://www.gledaitv.fan/city-tv-alternative-live-tv.html",
                 "https://freetv.studio/channel/CityTV.bg",
-                "https://www.seirsanduk.online/?id=city-tv&pass=&hash=",
+                "https://seirsanduk.us/city-tv-online",
             ],
             "url_hd": "https://www.gledaitv.fan/city-tv-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/city-tv-bg.png",
@@ -1192,7 +1213,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url": [
                 "https://www.gledaitv.fan/planeta-folk-live-tv.html",
                 "https://www.gledaitv.fan/planeta-folk-alternative-live-tv.html",
-                "https://www.seirsanduk.online/?id=planeta-folk&pass=&hash=",
+                "https://seirsanduk.us/planeta-folk-online",
             ],
             "url_hd": "https://www.gledaitv.fan/planeta-folk-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/planeta-folk-bg.png",
@@ -1201,7 +1222,7 @@ ALL_CHANNELS_NOT_SORTED = {
         },
         "Folklor TV": {
             "url": [
-                "https://www.seirsanduk.online/?id=folklor-tv&pass=&hash=",
+                "https://seirsanduk.us/folklor-tv-online",
             ],
             "url_hd": "",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/folklor-tv-bg.png",
@@ -1212,7 +1233,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url": [
                 "https://www.gledaitv.fan/planeta-hd-bg-live-tv.html",
                 "https://www.gledaitv.fan/planeta-hd-bg-alternative-live-tv.html",
-                "https://www.seirsanduk.online/?id=hd-planeta-hd&pass=&hash=",
+                "https://seirsanduk.us/planeta-hd-online",
             ],
             "url_hd": "https://www.gledaitv.fan/planeta-hd-bg-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/planeta-bg.png",
@@ -1238,7 +1259,7 @@ ALL_CHANNELS_NOT_SORTED = {
                 "https://www.gledaitv.fan/the-voice-live-tv.html",
                 "https://www.gledaitv.fan/the-voice-alternative-live-tv.html",
                 "https://freetv.studio/channel/TheVoice.bg",
-                "https://www.seirsanduk.online/?id=the-voice&pass=&hash=",
+                "https://seirsanduk.us/the-voice-online",
             ],
             "url_hd": "https://www.gledaitv.fan/the-voice-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/the-voice-bg.png",
@@ -1254,7 +1275,7 @@ ALL_CHANNELS_NOT_SORTED = {
         },
         "Tiankov TV": {
             "url": [
-                "https://www.seirsanduk.online/?id=tiankov-tv&pass=&hash=",
+                "https://seirsanduk.us/tiankov-tv-online",
             ],
             "url_hd": "",
             "image": "https://www.predavatel.com/bg/3/asenovgrad_img/tv-tiankov-folk.png",
@@ -1464,223 +1485,205 @@ ALL_CHANNELS_NOT_SORTED = {
             "epg_id": "NOW.70s.uk",
             "epg_source": "UK1",
         },
-            "Stingray Classic Rock": {
-      "url": ["https://freetv.studio/channel/StingrayClassicRock.ca"],
-      "url_hd": "",
-      "image": "https://i.imgur.com/FBgu8yB.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "Rock TV Macedonia": {
-      "url": ["https://freetv.studio/channel/RockTV.mk"],
-      "url_hd": "",
-      "image": "https://i.imgur.com/Y9miDQo.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "Eska Rock TV": {
-      "url": ["https://freetv.studio/channel/EskaRockTV.pl"],
-      "url_hd": "",
-      "image": "https://i.imgur.com/o0Fg19Q.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "BRIDGE Rock": {
-      "url": ["https://freetv.studio/channel/BRIDGERock.ru"],
-      "url_hd": "",
-      "image": "https://i.imgur.com/MHuwct2.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "Vevo Retro Rock": {
-      "url": ["https://freetv.studio/channel/VevoRetroRock.us"],
-      "url_hd": "",
-      "image": "https://i.imgur.com/H1Aap4E.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "AXS TV": {
-      "url": ["https://freetv.studio/channel/AXSTV.us"],
-      "url_hd": "",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/AXS_TV_logo.svg/960px-AXS_TV_logo.svg.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "VH1": {
-      "url": ["https://freetv.studio/channel/VH1.us"],
-      "url_hd": "",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/VH1_logonew.svg/960px-VH1_logonew.svg.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "Euro Indie Music Chart TV": {
-      "url": ["https://freetv.studio/channel/EuroIndieMusicChartTV.it"],
-      "url_hd": "",
-      "image": "https://i.imgur.com/lF0iofX.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "ON FM": {
-      "url": ["https://freetv.studio/channel/ONFM.pt"],
-      "url_hd": "",
-      "image": "https://onfmwordpressfiles.ams3.digitaloceanspaces.com/wp-content/uploads/2023/03/17130121/logo-on-fm.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "Eska TV Extra": {
-      "url": ["https://freetv.studio/channel/EskaTVExtra.pl"],
-      "url_hd": "",
-      "image": "https://i.imgur.com/pZAFshQ.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "Retroclub": {
-      "url": ["https://freetv.studio/channel/Retroclub.ar"],
-      "url_hd": "",
-      "image": "https://i.ibb.co/5ZpmjN4/retroclub.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "Radio Zona 90.3": {
-      "url": ["https://freetv.studio/channel/RadioZona903.cl"],
-      "url_hd": "",
-      "image": "https://cdn.m3u.cl/logo/1629_Radio_Zona_90_3.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "Music Box Classic": {
-      "url": ["https://freetv.studio/channel/MusicBoxClassic.cz"],
-      "url_hd": "",
-      "image": "https://musicboxclassic.com/music_box_classic_logo.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "Stingray Jukebox Oldies": {
-      "url": ["https://freetv.studio/channel/StingrayJukeboxOldies.ca"],
-      "url_hd": "",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "Pluto TV Classic TV Variety": {
-      "url": ["https://freetv.studio/channel/PlutoTVClassicTVVariety.us"],
-      "url_hd": "",
-      "image": "https://images.pluto.tv/channels/68d25c623175a2780d051d3a/colorLogoPNG_1758809678864.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "Rotana Classic": {
-      "url": ["https://freetv.studio/channel/RotanaClassic.sa"],
-      "url_hd": "",
-      "image": "https://i.imgur.com/pMMUvkt.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "Becker": {
-      "url": ["https://freetv.studio/channel/Becker.se"],
-      "url_hd": "",
-      "image": "https://images.pluto.tv/channels/672e157d7d5da5000812872d/colorLogoPNG-1731073515797.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "Nostalgia RU": {
-      "url": ["https://freetv.studio/channel/Nostalgia.ru"],
-      "url_hd": "",
-      "image": "https://i.imgur.com/YBdBc0J.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "Retro RU": {
-      "url": ["https://freetv.studio/channel/Retro.ru"],
-      "url_hd": "",
-      "image": "https://xml-epgservice.cdnvideo.ru/EPGService/hs/xmldata/852f4b92-cae5-463e-aad6-cd8844c5a49/logo/69.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "Bollywood Classic": {
-      "url": ["https://freetv.studio/channel/BollywoodClassic.ro"],
-      "url_hd": "",
-      "image": "https://i.imgur.com/ugPo6ca.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "Stingray Flashback 70's": {
-      "url": ["https://freetv.studio/channel/StingrayFlashback70s.ca"],
-      "url_hd": "",
-      "image": "https://i.imgur.com/jf5C9QF.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "That's 70s": {
-      "url": ["https://freetv.studio/channel/Thats70s.uk"],
-      "url_hd": "",
-      "image": "https://static.wikia.nocookie.net/logopedia/images/6/68/That%27s_70s_2023.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "Vevo '70s": {
-      "url": ["https://freetv.studio/channel/Vevo70s.us"],
-      "url_hd": "",
-      "image": "https://images.pluto.tv/channels/5f32f26bcd8aea00071240e5/featuredImage.jpg",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "Stingray Remember the 80s": {
-      "url": ["https://freetv.studio/channel/StingrayRememberthe80s.ca"],
-      "url_hd": "",
-      "image": "https://i.imgur.com/duwc8E8.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "Stingray Everything '80s": {
-      "url": ["https://freetv.studio/channel/StingrayEverything80s.ca"],
-      "url_hd": "",
-      "image": "https://i.imgur.com/6E3wYrb.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "That's 80s": {
-      "url": ["https://freetv.studio/channel/Thats80s.uk"],
-      "url_hd": "",
-      "image": "https://static.wikia.nocookie.net/logopedia/images/6/68/That%27s_70s_2023.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "Vevo '80s": {
-      "url": ["https://freetv.studio/channel/Vevo80s.us"],
-      "url_hd": "",
-      "image": "https://images.pluto.tv/channels/5fd7b8bf927e090007685853/featuredImage.jpg",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "Stingray Hit List": {
-      "url": ["https://freetv.studio/channel/StingrayHitList.ca"],
-      "url_hd": "",
-      "image": "https://i.imgur.com/lgpIwId.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "Stingray Nothin' But 90s": {
-      "url": ["https://freetv.studio/channel/StingrayNothinBut90s.ca"],
-      "url_hd": "",
-      "image": "https://i.imgur.com/Tq3I0po.png",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "Vevo '90s": {
-      "url": ["https://freetv.studio/channel/Vevo90s.us"],
-      "url_hd": "",
-      "image": "https://images.pluto.tv/channels/5fd7bb1f86d94a000796e2c2/featuredImage.jpg",
-      "epg_id": "",
-      "epg_source": ""
-    },
-    "Stingray Greatest Hits": {
-      "url": ["https://freetv.studio/channel/StingrayGreatestHits.ca"],
-      "url_hd": "",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",
-      "epg_id": "",
-      "epg_source": ""
-    }
+        "Stingray Classic Rock": {
+            "url": ["https://freetv.studio/channel/StingrayClassicRock.ca"],
+            "url_hd": "",
+            "image": "https://i.imgur.com/FBgu8yB.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "Rock TV Macedonia": {
+            "url": ["https://freetv.studio/channel/RockTV.mk"],
+            "url_hd": "",
+            "image": "https://i.imgur.com/Y9miDQo.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "Eska Rock TV": {
+            "url": ["https://freetv.studio/channel/EskaRockTV.pl"],
+            "url_hd": "",
+            "image": "https://i.imgur.com/o0Fg19Q.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "BRIDGE Rock": {
+            "url": ["https://freetv.studio/channel/BRIDGERock.ru"],
+            "url_hd": "",
+            "image": "https://i.imgur.com/MHuwct2.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "Vevo Retro Rock": {
+            "url": ["https://freetv.studio/channel/VevoRetroRock.us"],
+            "url_hd": "",
+            "image": "https://i.imgur.com/H1Aap4E.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+
+        "VH1": {
+            "url": ["https://freetv.studio/channel/VH1.us"],
+            "url_hd": "",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/VH1_logonew.svg/960px-VH1_logonew.svg.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "Euro Indie Music Chart TV": {
+            "url": ["https://freetv.studio/channel/EuroIndieMusicChartTV.it"],
+            "url_hd": "",
+            "image": "https://i.imgur.com/lF0iofX.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "ON FM": {
+            "url": ["https://freetv.studio/channel/ONFM.pt"],
+            "url_hd": "",
+            "image": "https://onfmwordpressfiles.ams3.digitaloceanspaces.com/wp-content/uploads/2023/03/17130121/logo-on-fm.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "Eska TV Extra": {
+            "url": ["https://freetv.studio/channel/EskaTVExtra.pl"],
+            "url_hd": "",
+            "image": "https://i.imgur.com/pZAFshQ.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "Retroclub": {
+            "url": ["https://freetv.studio/channel/Retroclub.ar"],
+            "url_hd": "",
+            "image": "https://i.ibb.co/5ZpmjN4/retroclub.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "Radio Zona 90.3": {
+            "url": ["https://freetv.studio/channel/RadioZona903.cl"],
+            "url_hd": "",
+            "image": "https://cdn.m3u.cl/logo/1629_Radio_Zona_90_3.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "Music Box Classic": {
+            "url": ["https://freetv.studio/channel/MusicBoxClassic.cz"],
+            "url_hd": "",
+            "image": "https://musicboxclassic.com/music_box_classic_logo.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "Stingray Jukebox Oldies": {
+            "url": ["https://freetv.studio/channel/StingrayJukeboxOldies.ca"],
+            "url_hd": "",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "Pluto TV Classic TV Variety": {
+            "url": ["https://freetv.studio/channel/PlutoTVClassicTVVariety.us"],
+            "url_hd": "",
+            "image": "https://images.pluto.tv/channels/68d25c623175a2780d051d3a/colorLogoPNG_1758809678864.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "Rotana Classic": {
+            "url": ["https://freetv.studio/channel/RotanaClassic.sa"],
+            "url_hd": "",
+            "image": "https://i.imgur.com/pMMUvkt.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+
+        "Nostalgia RU": {
+            "url": ["https://freetv.studio/channel/Nostalgia.ru"],
+            "url_hd": "",
+            "image": "https://i.imgur.com/YBdBc0J.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "Retro RU": {
+            "url": ["https://freetv.studio/channel/Retro.ru"],
+            "url_hd": "",
+            "image": "https://xml-epgservice.cdnvideo.ru/EPGService/hs/xmldata/852f4b92-cae5-463e-aad6-cd8844c5a49/logo/69.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+
+        "Stingray Flashback 70's": {
+            "url": ["https://freetv.studio/channel/StingrayFlashback70s.ca"],
+            "url_hd": "",
+            "image": "https://i.imgur.com/jf5C9QF.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "That's 70s": {
+            "url": ["https://freetv.studio/channel/Thats70s.uk"],
+            "url_hd": "",
+            "image": "https://static.wikia.nocookie.net/logopedia/images/6/68/That%27s_70s_2023.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "Vevo '70s": {
+            "url": ["https://freetv.studio/channel/Vevo70s.us"],
+            "url_hd": "",
+            "image": "https://images.pluto.tv/channels/5f32f26bcd8aea00071240e5/featuredImage.jpg",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "Stingray Remember the 80s": {
+            "url": ["https://freetv.studio/channel/StingrayRememberthe80s.ca"],
+            "url_hd": "",
+            "image": "https://i.imgur.com/duwc8E8.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "Stingray Everything '80s": {
+            "url": ["https://freetv.studio/channel/StingrayEverything80s.ca"],
+            "url_hd": "",
+            "image": "https://i.imgur.com/6E3wYrb.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "That's 80s": {
+            "url": ["https://freetv.studio/channel/Thats80s.uk"],
+            "url_hd": "",
+            "image": "https://static.wikia.nocookie.net/logopedia/images/6/68/That%27s_70s_2023.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "Vevo '80s": {
+            "url": ["https://freetv.studio/channel/Vevo80s.us"],
+            "url_hd": "",
+            "image": "https://images.pluto.tv/channels/5fd7b8bf927e090007685853/featuredImage.jpg",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "Stingray Hit List": {
+            "url": ["https://freetv.studio/channel/StingrayHitList.ca"],
+            "url_hd": "",
+            "image": "https://i.imgur.com/lgpIwId.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "Stingray Nothin' But 90s": {
+            "url": ["https://freetv.studio/channel/StingrayNothinBut90s.ca"],
+            "url_hd": "",
+            "image": "https://i.imgur.com/Tq3I0po.png",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "Vevo '90s": {
+            "url": ["https://freetv.studio/channel/Vevo90s.us"],
+            "url_hd": "",
+            "image": "https://images.pluto.tv/channels/5fd7bb1f86d94a000796e2c2/featuredImage.jpg",
+            "epg_id": "",
+            "epg_source": ""
+        },
+        "Stingray Greatest Hits": {
+            "url": ["https://freetv.studio/channel/StingrayGreatestHits.ca"],
+            "url_hd": "",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",
+            "epg_id": "",
+            "epg_source": ""
+        }
     },
 }
 
@@ -1738,7 +1741,8 @@ try:
     # entries have real logos and hand-picked stream URLs. The DLHD list
     # duplicates a few ("BTV ACTION", "TLC", "TRAVEL CHANNEL"), and
     # letting it through would show the same channel in two categories.
-    _taken = {n.upper() for _chs in ALL_CHANNELS_NOT_SORTED.values() for n in _chs}
+    _taken = {n.upper() for _chs in ALL_CHANNELS_NOT_SORTED.values()
+              for n in _chs}
 
     _DLHD_CATALOG = _build_dlhd_catalog()
     for _cat, _chs in _DLHD_CATALOG.items():
