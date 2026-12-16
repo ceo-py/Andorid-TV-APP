@@ -333,7 +333,7 @@ def _load_mapping() -> Dict[str, dict]:
         raise ValueError(
             f"DLHD EPG mapping has only {len(data)} entries — it is "
             f"truncated or truncated-and-emptied.\n"
-            f"  expected ~683. File: {MAPPING_JSON}\n"
+            f"  expected ~804. File: {MAPPING_JSON}\n"
             f"  Restore it with:\n"
             f"    git checkout -- {MAPPING_JSON.name}"
         )
