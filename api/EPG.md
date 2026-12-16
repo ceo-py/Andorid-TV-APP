@@ -52,9 +52,9 @@ The daily job reuses the existing pipeline at
         |  (systemd timer @ 12:00)                    |
         |                                             |
         |  1. builds Catalog from tv_channels         |
-        |     (curated 167 + DLHD 1,105 = 1,272)      |
+        |     (curated 192 + DLHD 1,111 = 1,303)      |
         |  2. runs api/fetch_epg.py (imported)        |
-        |  3. matches 1,272 -> 889 (70 %)             |
+        |  3. matches 1,303 -> 1,065 (82 %)           |
         |  4. copies outputs -> api/epg_data/latest/  |
         |  5. writes meta.json                        |
         +--------------------+------------------------+
@@ -251,12 +251,12 @@ Last refresh time, coverage stats, unmatched channels.
   "status": {
     "last_refresh_utc": "2026-09-28T07:47:49+00:00",
     "last_refresh_age_hours": 4.2,
-    "n_channels_with_epg": 889,
-    "n_channels_total": 1272,
-    "n_channels_explicit_mapping": 840,
-    "n_channels_fuzzy": 49,
-    "n_channels_unmatched": 383,
-    "n_programmes": 41898,
+    "n_channels_with_epg": 1065,
+    "n_channels_total": 1303,
+    "n_channels_explicit_mapping": 989,
+    "n_channels_fuzzy": 76,
+    "n_channels_unmatched": 238,
+    "n_programmes": 45887,
     "sources_used": ["BG1", "IT1", "DE1", "..."]
   },
   "unmatched": [
@@ -266,7 +266,7 @@ Last refresh time, coverage stats, unmatched channels.
 }
 ```
 
-`n_channels_total` counts the **whole** catalog (1,272), not just the served
+`n_channels_total` counts the **whole** catalog (1,303), not just the served
 subset — see §4.6.
 
 **Response 503** — the daily job hasn't run yet:
@@ -376,7 +376,7 @@ is `null` and `next` is populated. If the channel has no EPG at all, both are
 
 ### 4.4 · `GET /get-all-epg`
 
-Full EPG dict. **Heavy — ~17 MB** (1,272 channels × 51 XMLTV sources).
+Full EPG dict. **Heavy — ~20 MB** (1,303 catalogue channels × 64 XMLTV sources).
 Each programme has ISO-8601 `start` / `stop` in UTC. Clients are expected
 to fetch this once, cache it locally, and compute "what's on now" from
 the device clock.
@@ -398,7 +398,7 @@ filter the response is unchanged.
 | `channels` | `?channels=AMC%20USA,BNT%203` | Only these channel names (exact, case-insensitive) |
 
 ```bash
-# Bulgarian set only — ~2.6 MB instead of 17 MB
+# Bulgarian set only — ~2.6 MB instead of 20 MB
 curl 'https://tv-api.ceo-py.eu/get-all-epg?source=BG1,GLOBETV2,IPTVEPG_BG'
 
 # One category — ~4 MB
@@ -447,11 +447,11 @@ clients compare it against `epoch_ms` to compute the skew to apply.
 ### 4.6 · `GET /get-all-channels`
 
 The channel catalog. **Only the channels the matcher covered are returned** —
-889 of the 1,272 in the catalog. A channel with no schedule would render as
+1,065 of the 1,303 in the catalog. A channel with no schedule would render as
 an empty "now playing" row in the app, which is noise for the user, so the
-383 unmatched ones are left out.
+238 unmatched ones are left out.
 
-**Request:** none. `?include_no_epg=1` returns the complete 1,272-channel
+**Request:** none. `?include_no_epg=1` returns the complete 1,303-channel
 catalog instead (useful for debugging coverage, or for a client that wants
 to show a channel even without a schedule).
 
@@ -463,18 +463,18 @@ to show a channel even without a schedule).
     "Sport": { "NBA TV": { "url": ["..."], "url_hd": "", "image": "", "epg_id": "...", "epg_source": "..." } },
     "Movie": { "...": "..." }
   },
-  "n_channels": 889
+  "n_channels": 1065
 }
 ```
 
 The filter is applied **at request time**, not in the catalog:
 
-- The EPG pipeline still sees all 1,272 channels, so a channel can pick up a
+- The EPG pipeline still sees all 1,303 channels, so a channel can pick up a
   match on a later run.
 - `/get-channel-video-url` still resolves any channel that was ever in the
   catalog (it looks up `ALL_CHANNELS`, not the filtered response).
-- `/epg-status` still reports the full picture — total 1,272, covered 889,
-  unmatched 383 — plus the list of unmatched names.
+- `/epg-status` still reports the full picture — total 1,303, covered 1,065,
+  unmatched 238 — plus the list of unmatched names.
 
 Categories that end up empty after filtering are omitted entirely.
 
@@ -617,7 +617,7 @@ fetch). See [`_load_json()`](epg_service.py).
 
 - **No secrets.** Every XMLTV endpoint hit is plaintext HTTPS — no API keys, no
   cookies, no signing.
-- **Disk space.** `api/epg_data/latest/` is ~19 MB (it holds the full 1,272-channel
+- **Disk space.** `api/epg_data/latest/` is ~20 MB (it holds the full 1,303-channel
   catalog). The upstream pipeline retains a per-run mirror at
   `api/data/<run-ts>/` (~60 MB each) — without pruning this directory grows by
   ~2 GB/month. The script's `--keep-runs N` flag (default 1) prunes old run
@@ -661,12 +661,12 @@ streams. They live outside `tv_channels.py` so that file stays readable:
 | File | Role |
 |---|---|
 | [api/dlhd-channels.json](dlhd-channels.json) | The raw channel list (`letter`, `name`, `id`, `watchUrl`) |
-| [api/dlhd_epg_mapping.json](dlhd_epg_mapping.json) | Generated + hand-audited `name → {epg_id, epg_source}` table (683 entries) |
+| [api/dlhd_epg_mapping.json](dlhd_epg_mapping.json) | Generated + hand-audited `name → {epg_id, epg_source}` table (804 entries) |
 | [api/dlhd_channels.py](dlhd_channels.py) | Turns the two files above into catalog entries |
 
 `tv_channels.py` merges the DLHD catalog into `ALL_CHANNELS_NOT_SORTED`
 at import time, so every consumer (Flask API, EPG pipeline, Android
-app) sees one unified list of **1,272 channels**. A DLHD entry whose name
+app) sees one unified list of **1,303 channels**. A DLHD entry whose name
 already exists anywhere in the curated catalog is skipped, so no channel is
 listed twice (the DLHD list duplicates `BTV ACTION`, `TLC` and
 `TRAVEL CHANNEL`).
@@ -678,13 +678,25 @@ inferred from the channel name using the keyword table in
 
 **Explicit vs fuzzy matching.** Every DLHD channel with a mapping in
 `dlhd_epg_mapping.json` gets an explicit `epg_id` / `epg_source` and
-bypasses the fuzzy matcher. The 428 channels without a mapping carry the
+bypasses the fuzzy matcher. The 237 channels without a mapping carry the
 marker `epg_excluded: True` — `fetch_epg_daily._build_catalog()` keeps
 them out of the fuzzy catalog entirely, because the DLHD names contain
 many near-collisions ("TNT USA" vs "TNT Brasil", "RTP 3 Portugal" vs
 "RTP 3 Switzerland") that a fuzzy matcher gets wrong. They still show up
 in `epg_unmatched.json` (and therefore in `/epg-status`) so the coverage
 report stays truthful.
+
+**How a mapping is made.** Every entry was checked against the feeds on the
+server: the `epg_id` has to exist in that source's channel index and it has
+to carry programmes (a channel with none delivers no schedule), and the
+country the channel name carries — a full word ("Poland") or a bare code
+("NZ", "SW", "PL") — has to agree with the country of the XMLTV id
+(`Novasports1.gr` → `gr`). A wrong mapping publishes a wrong schedule,
+which is worse than no schedule, so a name that cannot be matched safely is
+left without one. `api/tools/extend_dlhd_mapping.py` proposes the
+candidates (country rule, bare codes, and the joined-word variants the
+feeds need: "SkySp", "Novasports1"); it only ever adds entries and never
+removes an audited one.
 
 **Stream URLs** point at the site's current host,
 `https://thedaddy.pk/watch.php?id=<id>` — `dlive.sx` 301-redirects
@@ -740,7 +752,7 @@ the earliest one lands on today. It runs after each download and is
 idempotent.
 
 **What the client sees.** Only the EPG-covered channels are served —
-`/get-all-channels` returns 889, not 1,272 (see §4.6). The 383 channels
+`/get-all-channels` returns 1,065, not 1,303 (see §4.6). The 238 channels
 with no usable schedule are dropped from the response so the app doesn't
 render empty "now playing" rows, but they stay in the catalog so the daily
 job keeps trying them.
