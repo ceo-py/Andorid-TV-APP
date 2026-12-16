@@ -100,10 +100,13 @@ def get_all_channels():
 # -----------------------------------------------------------------------------
 def _epg_not_ready():
     """Standard 503 response when the daily fetch hasn't run yet."""
-    return jsonify({
+    resp = jsonify({
         "success": False,
         "error": "EPG not yet generated — run fetch_epg_daily.py --run-once",
-    }), 503
+    })
+    resp.status_code = 503
+    resp.headers["Cache-Control"] = "no-store"
+    return resp
 
 
 @app.route("/epg-status", methods=["GET"])
@@ -377,7 +380,7 @@ def get_all_epg():
     # Conditional GET — short-circuit with 304 if the client's cached
     # copy is still current.
     if_none_match = request.headers.get("If-None-Match")
-    if if_none_match and if_none_match.strip('"') == etag:
+    if if_none_match and _etag_matches(if_none_match, etag):
         resp = jsonify({})
         resp.status_code = 304
         resp.headers["ETag"] = f'"{etag}"'
@@ -442,6 +445,24 @@ def _csv_param(name: str) -> set[str]:
     return {p.strip().upper() for p in raw.split(",") if p.strip()}
 
 
+def _etag_matches(header: str, etag: str) -> bool:
+    """Weak comparison, as RFC 7232 asks for ``If-None-Match``.
+
+    The edge weakens the ETag of a gzipped answer (``W/"abc"``), and the tag
+    the client stores is the one it was given, so a strong comparison never
+    matched and the whole guide came down again.
+    """
+    for tag in header.split(","):
+        tag = tag.strip()
+        if tag == "*":
+            return True
+        if tag.startswith("W/"):
+            tag = tag[2:]
+        if tag.strip('"') == etag:
+            return True
+    return False
+
+
 @app.route("/server-time", methods=["GET"])
 def server_time():
     """Server's current UTC time.
@@ -502,9 +523,16 @@ def get_current_all():
 
 @app.after_request
 def _cache_control(resp):
-    """EPG data is refreshed daily — cacheable for 15 minutes."""
+    """EPG data is refreshed daily — cacheable for 15 minutes.
+
+    A response that already says how long it may be cached keeps that
+    answer: ``/get-all-epg`` sets its own lifetime (24 h for the whole day,
+    15 min for a filtered slice), and the "not ready" 503 is ``no-store``.
+    """
+    if resp.headers.get("Cache-Control"):
+        return resp
     if request.path.startswith(("/epg-status", "/get-channel-epg",
-                                "/get-channel-current", "/get-all-epg",
+                                "/get-channel-current",
                                 "/get-current-all")):
         resp.headers["Cache-Control"] = "public, max-age=900"
     # /server-time must NOT be cached — clients use it to sync their clock.

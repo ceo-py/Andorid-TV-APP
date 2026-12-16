@@ -13,7 +13,7 @@ Flask app serving TV channel data + EPG (Electronic Program Guide).
 | `GET` | `/epg-status` | — | When EPG was last refreshed + coverage stats |
 | `GET` | `/get-channel-epg` | `?channel_type=&channel_name=&date=YYYY-MM-DD` | All programmes for one channel |
 | `GET` | `/get-channel-current` | `?channel_name=` | What's playing now + what's next |
-| `GET` | `/get-current-all` | `?channel_type=` (optional) | What's airing on every channel right now |
+| `GET` | `/get-current-all` | `?channel_type=` (optional) | What's airing on every channel right now, with the next programme |
 | `GET` | `/get-all-epg` | `?source=&category=&channels=` (optional) | Full EPG dict (~17 MB). Client computes current locally. |
 | `GET` | `/server-time` | — | Server's current UTC time. Clients use this to sync their clock. |
 

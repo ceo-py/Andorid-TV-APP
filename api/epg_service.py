@@ -251,8 +251,10 @@ def current_programmes(channel_name, now=None):
         except (KeyError, ValueError):
             continue
         if start <= now < stop:
-            current = p
-            break
+            if current is None:
+                current = p
+            # Keep looking: the programme after this one is the ``next``.
+            continue
         if start > now:
             # Programmes are sorted by start ascending in epg.json, so this is
             # the first one in the future.
@@ -297,12 +299,14 @@ def now_playing_all(now=None):
             except (KeyError, ValueError):
                 continue
             if start <= now < stop:
-                current = p
-                total = (stop - start).total_seconds()
-                elapsed = (now - start).total_seconds()
-                if total > 0:
-                    progress = round(elapsed / total, 4)
-                break
+                if current is None:
+                    current = p
+                    total = (stop - start).total_seconds()
+                    elapsed = (now - start).total_seconds()
+                    if total > 0:
+                        progress = round(elapsed / total, 4)
+                # Keep looking: the programme after this one is the ``next``.
+                continue
             if start > now:
                 nxt = p
                 break
@@ -314,22 +318,6 @@ def now_playing_all(now=None):
         })
     out.sort(key=lambda r: r["channel"])
     return out
-
-    current = None
-    for p in progs:
-        try:
-            start, stop = _programme_window(p)
-        except (KeyError, ValueError):
-            continue
-        if start <= now < stop:
-            current = p
-            break
-        if start > now:
-            # Programmes are sorted by start ascending in epg.json, so this is
-            # the first one in the future.
-            return current, p
-    # ``now`` is past the last programme in the file.
-    return current, None
 
 
 def _parse_date(s):
