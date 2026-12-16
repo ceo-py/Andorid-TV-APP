@@ -376,7 +376,7 @@ is `null` and `next` is populated. If the channel has no EPG at all, both are
 
 ### 4.4 · `GET /get-all-epg`
 
-Full EPG dict. **Heavy — ~20 MB** (1,303 catalogue channels × 64 XMLTV sources).
+Full EPG dict. **Heavy — ~20 MB** (1,303 catalogue channels × 58 XMLTV sources).
 Each programme has ISO-8601 `start` / `stop` in UTC. Clients are expected
 to fetch this once, cache it locally, and compute "what's on now" from
 the device clock.
