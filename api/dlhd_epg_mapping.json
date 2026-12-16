@@ -5510,5 +5510,925 @@
   "programs": 0,
   "display": "boec",
   "country_match": null
+ },
+ "Al Iraqiya Sports": {
+  "epg_id": "Al.Iraqiya.Sport.HD.ae",
+  "epg_source": "AE1",
+  "score": 0.846,
+  "programs": 0,
+  "display": "Al Iraqiya Sport HD",
+  "country_match": true
+ },
+ "Arena Sports Tenis Serbia": {
+  "epg_id": "Arena.Tenis.rs",
+  "epg_source": "RS1",
+  "score": 0.725,
+  "programs": 0,
+  "display": "Arena Tenis",
+  "country_match": true
+ },
+ "Astro Cricket": {
+  "epg_id": "Astro.Cricket.my",
+  "epg_source": "MY1",
+  "score": 1.0,
+  "programs": 0,
+  "display": "Astro Cricket",
+  "country_match": true
+ },
+ "Azteca 7 MX": {
+  "epg_id": "Azteca.7.(XHLAT).Nuevo.Laredo.MX.mx",
+  "epg_source": "MX1",
+  "score": 0.57,
+  "programs": 0,
+  "display": "Azteca 7 (XHLAT) Nuevo Laredo MX",
+  "country_match": true
+ },
+ "Canal+ Extra 1 Poland": {
+  "epg_id": "CANAL+.EXTRA.1.HD.pl",
+  "epg_source": "PL1",
+  "score": 0.827,
+  "programs": 0,
+  "display": "CANAL+ EXTRA 1 HD",
+  "country_match": true
+ },
+ "Canal+ Extra 2 Poland": {
+  "epg_id": "CANAL+.EXTRA.2.HD.pl",
+  "epg_source": "PL1",
+  "score": 0.827,
+  "programs": 0,
+  "display": "CANAL+ EXTRA 2 HD",
+  "country_match": true
+ },
+ "Canal+ Extra 3 Poland": {
+  "epg_id": "CANAL+.EXTRA.3.HD.pl",
+  "epg_source": "PL1",
+  "score": 0.827,
+  "programs": 0,
+  "display": "CANAL+ EXTRA 3 HD",
+  "country_match": true
+ },
+ "Canal+ Extra 4 Poland": {
+  "epg_id": "CANAL+.EXTRA.4.HD.pl",
+  "epg_source": "PL1",
+  "score": 0.827,
+  "programs": 0,
+  "display": "CANAL+ EXTRA 4 HD",
+  "country_match": true
+ },
+ "Canal+ Extra 5 Poland": {
+  "epg_id": "CANAL+.EXTRA.5.HD.pl",
+  "epg_source": "PL1",
+  "score": 0.827,
+  "programs": 0,
+  "display": "CANAL+ EXTRA 5 HD",
+  "country_match": true
+ },
+ "Canal+ Extra 6 Poland": {
+  "epg_id": "CANAL+.EXTRA.6.HD.pl",
+  "epg_source": "PL1",
+  "score": 0.827,
+  "programs": 0,
+  "display": "CANAL+ EXTRA 6 HD",
+  "country_match": true
+ },
+ "Canal+ Extra 7 Poland": {
+  "epg_id": "CANAL+.EXTRA.7.HD.pl",
+  "epg_source": "PL1",
+  "score": 0.827,
+  "programs": 0,
+  "display": "CANAL+ EXTRA 7 HD",
+  "country_match": true
+ },
+ "Canal+ Seriale Poland": {
+  "epg_id": "CANAL+.Seriale.HD.pl",
+  "epg_source": "PL1",
+  "score": 0.827,
+  "programs": 0,
+  "display": "CANAL+ Seriale HD",
+  "country_match": true
+ },
+ "Claro Sports MX": {
+  "epg_id": "Claro.Sports.1.mx",
+  "epg_source": "MX1",
+  "score": 0.767,
+  "programs": 0,
+  "display": "Claro Sports 1",
+  "country_match": true
+ },
+ "Combate Brasil": {
+  "epg_id": "Combate.br",
+  "epg_source": "BR2",
+  "score": 0.815,
+  "programs": 0,
+  "display": "Combate",
+  "country_match": true
+ },
+ "Cytavision Sports 1 Cyprus": {
+  "epg_id": "Cytavision.Sports.1HD.cy",
+  "epg_source": "CY1",
+  "score": 0.831,
+  "programs": 0,
+  "display": "Cytavision Sports 1HD",
+  "country_match": true
+ },
+ "Cytavision Sports 2 Cyprus": {
+  "epg_id": "Cytavision.Sports.2HD.cy",
+  "epg_source": "CY1",
+  "score": 0.831,
+  "programs": 0,
+  "display": "Cytavision Sports 2HD",
+  "country_match": true
+ },
+ "Cytavision Sports 3 Cyprus": {
+  "epg_id": "Cytavision.Sports.3HD.cy",
+  "epg_source": "CY1",
+  "score": 0.831,
+  "programs": 0,
+  "display": "Cytavision Sports 3HD",
+  "country_match": true
+ },
+ "Cytavision Sports 4 Cyprus": {
+  "epg_id": "Cytavision.Sports.4HD.cy",
+  "epg_source": "CY1",
+  "score": 0.831,
+  "programs": 0,
+  "display": "Cytavision Sports 4HD",
+  "country_match": true
+ },
+ "Cytavision Sports 5 Cyprus": {
+  "epg_id": "Cytavision.Sports.5HD.cy",
+  "epg_source": "CY1",
+  "score": 0.831,
+  "programs": 0,
+  "display": "Cytavision Sports 5HD",
+  "country_match": true
+ },
+ "Cytavision Sports 6 Cyprus": {
+  "epg_id": "Cytavision.Sports.6HD.cy",
+  "epg_source": "CY1",
+  "score": 0.831,
+  "programs": 0,
+  "display": "Cytavision Sports 6HD",
+  "country_match": true
+ },
+ "Cytavision Sports 7 Cyprus": {
+  "epg_id": "Cytavision.Sports.7HD.cy",
+  "epg_source": "CY1",
+  "score": 0.831,
+  "programs": 0,
+  "display": "Cytavision Sports 7HD",
+  "country_match": true
+ },
+ "DSTV M-Net": {
+  "epg_id": "M-Net.HD.za",
+  "epg_source": "ZA1",
+  "score": 0.815,
+  "programs": 0,
+  "display": "M-Net HD",
+  "country_match": true
+ },
+ "DSTV Mzansi Magic": {
+  "epg_id": "Mzansi.Magic.HD.za",
+  "epg_source": "ZA1",
+  "score": 0.829,
+  "programs": 0,
+  "display": "Mzansi Magic HD",
+  "country_match": true
+ },
+ "ESPN 1 MX": {
+  "epg_id": "ESPN.MX.mx",
+  "epg_source": "MX1",
+  "score": 0.9,
+  "programs": 0,
+  "display": "ESPN MX",
+  "country_match": true
+ },
+ "ESPN Brasil": {
+  "epg_id": "ESPN.br",
+  "epg_source": "BR1",
+  "score": 0.805,
+  "programs": 0,
+  "display": "ESPN",
+  "country_match": true
+ },
+ "FanDuel Sports Network Arizona": {
+  "epg_id": "FanDuel.Sports.Network.us",
+  "epg_source": "FANDUEL1",
+  "score": 0.831,
+  "programs": 0,
+  "display": "FanDuel Sports Network",
+  "country_match": true
+ },
+ "Globo RIO": {
+  "epg_id": "Globo.br",
+  "epg_source": "BR2",
+  "score": 0.819,
+  "programs": 0,
+  "display": "Globo",
+  "country_match": true
+ },
+ "Headline News": {
+  "epg_id": "Headline.News.in",
+  "epg_source": "IN1",
+  "score": 1.0,
+  "programs": 0,
+  "display": "Headline News",
+  "country_match": true
+ },
+ "LaLiga SmartBank TV": {
+  "epg_id": "LaLiga.TV.es",
+  "epg_source": "ES1",
+  "score": 0.725,
+  "programs": 0,
+  "display": "LaLiga TV",
+  "country_match": true
+ },
+ "M4 Sports Hungary": {
+  "epg_id": "m4.hu",
+  "epg_source": "HU1",
+  "score": 0.788,
+  "programs": 0,
+  "display": "m4",
+  "country_match": true
+ },
+ "MASN USA": {
+  "epg_id": "MASN.-.Mid.Atlantic.Sports.Network.us2",
+  "epg_source": "US2",
+  "score": 0.5,
+  "programs": 0,
+  "display": "MASN - Mid Atlantic Sports Network",
+  "country_match": true
+ },
+ "Movistar Deportes Spain": {
+  "epg_id": "Movistar.Deportes.1.es",
+  "epg_source": "ES1",
+  "score": 0.767,
+  "programs": 0,
+  "display": "Movistar Deportes 1",
+  "country_match": true
+ },
+ "NBC Universo": {
+  "epg_id": "UNIVERSO.HD.us2",
+  "epg_source": "US2",
+  "score": 0.827,
+  "programs": 0,
+  "display": "UNIVERSO HD",
+  "country_match": true
+ },
+ "Nova Sports 1 Greece": {
+  "epg_id": "Novasports1.gr",
+  "epg_source": "GR1",
+  "score": 1.0,
+  "programs": 30,
+  "display": "Novasports1",
+  "country_match": true
+ },
+ "Nova Sports 2 Greece": {
+  "epg_id": "Novasports2.gr",
+  "epg_source": "GR1",
+  "score": 1.0,
+  "programs": 32,
+  "display": "Novasports2",
+  "country_match": true
+ },
+ "Nova Sports 3 Greece": {
+  "epg_id": "Novasports3.gr",
+  "epg_source": "GR1",
+  "score": 1.0,
+  "programs": 28,
+  "display": "Novasports3",
+  "country_match": true
+ },
+ "Nova Sports Start Greece": {
+  "epg_id": "Novasports.Start.gr",
+  "epg_source": "GR1",
+  "score": 1.0,
+  "programs": 40,
+  "display": "Novasports Start",
+  "country_match": true
+ },
+ "ONE 1 HD Israel": {
+  "epg_id": "ONE.HD.il",
+  "epg_source": "IL1",
+  "score": 0.794,
+  "programs": 0,
+  "display": "ONE HD",
+  "country_match": true
+ },
+ "PTV Sports": {
+  "epg_id": "PTV.ph",
+  "epg_source": "PH2",
+  "score": 0.801,
+  "programs": 0,
+  "display": "PTV",
+  "country_match": true
+ },
+ "Polsat Film Poland": {
+  "epg_id": "Polsat.Film.pl",
+  "epg_source": "PL1",
+  "score": 0.823,
+  "programs": 0,
+  "display": "Polsat Film",
+  "country_match": true
+ },
+ "Polsat Sport 1 Poland": {
+  "epg_id": "Polsat.Sport.HD.pl",
+  "epg_source": "PL1",
+  "score": 0.82,
+  "programs": 0,
+  "display": "Polsat Sport HD",
+  "country_match": true
+ },
+ "Polsat Sport Extra 1 HD Poland": {
+  "epg_id": "Polsat.Sport.Extra.HD.pl",
+  "epg_source": "PL1",
+  "score": 0.822,
+  "programs": 0,
+  "display": "Polsat Sport Extra HD",
+  "country_match": true
+ },
+ "Polsat Sport Fight HD Poland": {
+  "epg_id": "Polsat.Sport.Fight.HD.pl",
+  "epg_source": "PL1",
+  "score": 0.825,
+  "programs": 0,
+  "display": "Polsat Sport Fight HD",
+  "country_match": true
+ },
+ "Polsat Sport NEWS HD Poland": {
+  "epg_id": "Polsat.Sport.News.HD.pl",
+  "epg_source": "PL1",
+  "score": 0.824,
+  "programs": 0,
+  "display": "Polsat Sport News HD",
+  "country_match": true
+ },
+ "Polsat Sport Poland": {
+  "epg_id": "Polsat.Sport.pl",
+  "epg_source": "PL1",
+  "score": 0.824,
+  "programs": 0,
+  "display": "Polsat Sport",
+  "country_match": true
+ },
+ "Polsat Sport Premium 1 Super HD PL": {
+  "epg_id": "Polsat.Sport.Premium.1.pl",
+  "epg_source": "PL1",
+  "score": 0.825,
+  "programs": 0,
+  "display": "Polsat Sport Premium 1",
+  "country_match": true
+ },
+ "Polsat Sport Premium 2 Poland": {
+  "epg_id": "Polsat.Sport.Premium.2.pl",
+  "epg_source": "PL1",
+  "score": 0.833,
+  "programs": 0,
+  "display": "Polsat Sport Premium 2",
+  "country_match": true
+ },
+ "RTE 1": {
+  "epg_id": "RTE.One.HD.ie",
+  "epg_source": "IE1",
+  "score": 0.725,
+  "programs": 0,
+  "display": "RTE One HD",
+  "country_match": true
+ },
+ "RTE 2": {
+  "epg_id": "RTE.Two.HD.ie",
+  "epg_source": "IE1",
+  "score": 0.725,
+  "programs": 0,
+  "display": "RTE Two HD",
+  "country_match": true
+ },
+ "SSC Sport 1": {
+  "epg_id": "Sport.1.al",
+  "epg_source": "AL1",
+  "score": 0.825,
+  "programs": 0,
+  "display": "Sport 1",
+  "country_match": true
+ },
+ "SSC Sport 2": {
+  "epg_id": "Sport.2.al",
+  "epg_source": "AL1",
+  "score": 0.825,
+  "programs": 0,
+  "display": "Sport 2",
+  "country_match": true
+ },
+ "Showtime Family Zone (SHO Family Zone) USA": {
+  "epg_id": "Showtime.Familyzone.HD.us2",
+  "epg_source": "US2",
+  "score": 0.493,
+  "programs": 0,
+  "display": "Showtime Familyzone HD",
+  "country_match": true
+ },
+ "Sky Cinema Greats UK": {
+  "epg_id": "Sky.Greats.uk",
+  "epg_source": "UK1",
+  "score": 0.767,
+  "programs": 0,
+  "display": "Sky Greats",
+  "country_match": true
+ },
+ "Sky History": {
+  "epg_id": "Sky.HistoryHD.uk",
+  "epg_source": "UK1",
+  "score": 1.0,
+  "programs": 0,
+  "display": "Sky HistoryHD",
+  "country_match": true
+ },
+ "Sky Sports Action UK": {
+  "epg_id": "SkySp.Action.uk",
+  "epg_source": "UK1",
+  "score": 0.125,
+  "programs": 0,
+  "display": "SkySp Action",
+  "country_match": true
+ },
+ "Sky Sports Cricket": {
+  "epg_id": "SkySp.Cricket.uk",
+  "epg_source": "UK1",
+  "score": 1.0,
+  "programs": 83,
+  "display": "SkySp Cricket",
+  "country_match": true
+ },
+ "Sky Sports F1 UK": {
+  "epg_id": "SkySp.F1.uk",
+  "epg_source": "UK1",
+  "score": 0.125,
+  "programs": 0,
+  "display": "SkySp F1",
+  "country_match": true
+ },
+ "Sky Sports Golf UK": {
+  "epg_id": "SkySp.Golf.uk",
+  "epg_source": "UK1",
+  "score": 0.125,
+  "programs": 0,
+  "display": "SkySp Golf",
+  "country_match": true
+ },
+ "Sky Sports MIX UK": {
+  "epg_id": "SkySp.Mix.HD.uk",
+  "epg_source": "UK1",
+  "score": 0.125,
+  "programs": 0,
+  "display": "SkySp Mix HD",
+  "country_match": true
+ },
+ "Sky Sports Racing UK": {
+  "epg_id": "SkySp.Racing.HD.uk",
+  "epg_source": "UK1",
+  "score": 1.0,
+  "programs": 43,
+  "display": "SkySp Racing HD",
+  "country_match": true
+ },
+ "Sky Sports Tennis UK": {
+  "epg_id": "SkySp.Tennis.HD.uk",
+  "epg_source": "UK1",
+  "score": 0.125,
+  "programs": 0,
+  "display": "SkySp Tennis HD",
+  "country_match": true
+ },
+ "SporTV Brasil": {
+  "epg_id": "SporTV.br",
+  "epg_source": "BR2",
+  "score": 0.812,
+  "programs": 0,
+  "display": "SporTV",
+  "country_match": true
+ },
+ "Starz Kids & Family": {
+  "epg_id": "Starz.Kids.HD.us2",
+  "epg_source": "US2",
+  "score": 0.817,
+  "programs": 0,
+  "display": "Starz Kids HD",
+  "country_match": true
+ },
+ "SuperSport Cricket": {
+  "epg_id": "CRICKET.za",
+  "epg_source": "ZA1",
+  "score": 0.807,
+  "programs": 0,
+  "display": "CRICKET",
+  "country_match": true
+ },
+ "SuperSport Golf": {
+  "epg_id": "GOLF.za",
+  "epg_source": "ZA1",
+  "score": 0.799,
+  "programs": 0,
+  "display": "GOLF",
+  "country_match": true
+ },
+ "SuperSport Grandstand": {
+  "epg_id": "GRANDSTAND.za",
+  "epg_source": "ZA1",
+  "score": 0.813,
+  "programs": 0,
+  "display": "GRANDSTAND",
+  "country_match": true
+ },
+ "SuperSport MaXimo 1": {
+  "epg_id": "MAXIMO.1.za",
+  "epg_source": "ZA1",
+  "score": 0.809,
+  "programs": 0,
+  "display": "MAXIMO 1",
+  "country_match": true
+ },
+ "SuperSport Motorsport": {
+  "epg_id": "MOTORSPORT.za",
+  "epg_source": "ZA1",
+  "score": 0.813,
+  "programs": 0,
+  "display": "MOTORSPORT",
+  "country_match": true
+ },
+ "SuperSport PSL": {
+  "epg_id": "PSL.za",
+  "epg_source": "ZA1",
+  "score": 0.795,
+  "programs": 0,
+  "display": "PSL",
+  "country_match": true
+ },
+ "SuperSport Rugby": {
+  "epg_id": "RUGBY.za",
+  "epg_source": "ZA1",
+  "score": 0.802,
+  "programs": 0,
+  "display": "RUGBY",
+  "country_match": true
+ },
+ "TNT Brasil": {
+  "epg_id": "TNT.br",
+  "epg_source": "BR2",
+  "score": 0.801,
+  "programs": 0,
+  "display": "TNT",
+  "country_match": true
+ },
+ "TVE La 1 Spain": {
+  "epg_id": "La.1.es",
+  "epg_source": "ES1",
+  "score": 0.8,
+  "programs": 0,
+  "display": "La 1",
+  "country_match": true
+ },
+ "TVE La 2 Spain": {
+  "epg_id": "La.2.es",
+  "epg_source": "ES1",
+  "score": 0.8,
+  "programs": 0,
+  "display": "La 2",
+  "country_match": true
+ },
+ "Tennis HD Stream": {
+  "epg_id": "Tennis.Channel.HD.us2",
+  "epg_source": "US2",
+  "score": 0.725,
+  "programs": 0,
+  "display": "Tennis Channel HD",
+  "country_match": true
+ },
+ "Tipik Belgium": {
+  "epg_id": "Tipik.be",
+  "epg_source": "BE2",
+  "score": 0.807,
+  "programs": 0,
+  "display": "Tipik",
+  "country_match": true
+ },
+ "USA Network": {
+  "epg_id": "USA.Network.HD.us2",
+  "epg_source": "US2",
+  "score": 1.0,
+  "programs": 0,
+  "display": "USA Network HD",
+  "country_match": true
+ },
+ "VTV+ Uruguay": {
+  "epg_id": "[VTVMUR].VTV.PLUS.uy",
+  "epg_source": "UY1",
+  "score": 1.0,
+  "programs": 41,
+  "display": "[VTVMUR] VTV PLUS",
+  "country_match": true
+ },
+ "Win Sports+ Columbia": {
+  "epg_id": "Win.Sports+.co",
+  "epg_source": "CO1",
+  "score": 0.819,
+  "programs": 0,
+  "display": "Win Sports+",
+  "country_match": true
+ },
+ "Yes Movies Action Israel": {
+  "epg_id": "סלקום.ACTION.MOVIES.il",
+  "epg_source": "IL1",
+  "score": 0.725,
+  "programs": 0,
+  "display": "סלקום ACTION MOVIES",
+  "country_match": true
+ },
+ "Yes Movies Comedy Israel": {
+  "epg_id": "סלקום.COMEDY.MOVIES.il",
+  "epg_source": "IL1",
+  "score": 0.725,
+  "programs": 0,
+  "display": "סלקום COMEDY MOVIES",
+  "country_match": true
+ },
+ "Nova Sports 4 Greece": {
+  "epg_id": "Novasports4.gr",
+  "epg_source": "GR1",
+  "score": 1.0,
+  "programs": 29,
+  "display": "Novasports4",
+  "country_match": true
+ },
+ "Nova Sports 5 Greece": {
+  "epg_id": "Novasports5.gr",
+  "epg_source": "GR1",
+  "score": 1.0,
+  "programs": 27,
+  "display": "Novasports5",
+  "country_match": true
+ },
+ "Nova Sports 6 Greece": {
+  "epg_id": "Novasports6.gr",
+  "epg_source": "GR1",
+  "score": 1.0,
+  "programs": 30,
+  "display": "Novasports6",
+  "country_match": true
+ },
+ "Nova Sports News Greece": {
+  "epg_id": "Novasports.News.gr",
+  "epg_source": "GR1",
+  "score": 1.0,
+  "programs": 10,
+  "display": "Novasports News",
+  "country_match": true
+ },
+ "Nova Sports Prime Greece": {
+  "epg_id": "Novasports.Prime.gr",
+  "epg_source": "GR1",
+  "score": 1.0,
+  "programs": 41,
+  "display": "Novasports Prime",
+  "country_match": true
+ },
+ "Sky Sports Main Event": {
+  "epg_id": "SkySpMainEvHD.uk",
+  "epg_source": "UK1",
+  "score": 1.0,
+  "programs": 59,
+  "display": "SkySpMainEvHD",
+  "country_match": true
+ },
+ "MagentaSport 3 Greece": {
+  "epg_id": "Magenta.Sport.3.gr",
+  "epg_source": "GR1",
+  "score": 1.0,
+  "programs": 54,
+  "display": "Magenta Sport 3",
+  "country_match": true
+ },
+ "SuperSport Variety 1": {
+  "epg_id": "SS.Variety.1.za",
+  "epg_source": "ZA1",
+  "score": 1.0,
+  "programs": 69,
+  "display": "SS Variety 1",
+  "country_match": true
+ },
+ "SuperSport Variety 2": {
+  "epg_id": "SS.Variety.2.za",
+  "epg_source": "ZA1",
+  "score": 1.0,
+  "programs": 110,
+  "display": "SS Variety 2",
+  "country_match": true
+ },
+ "SuperSport Variety 3": {
+  "epg_id": "SS.Variety.3.za",
+  "epg_source": "ZA1",
+  "score": 1.0,
+  "programs": 126,
+  "display": "SS Variety 3",
+  "country_match": true
+ },
+ "SuperSport Variety 4": {
+  "epg_id": "SS.Variety.4.za",
+  "epg_source": "ZA1",
+  "score": 1.0,
+  "programs": 90,
+  "display": "SS Variety 4",
+  "country_match": true
+ },
+ "SuperSport Action": {
+  "epg_id": "SS.Action.za",
+  "epg_source": "ZA1",
+  "score": 1.0,
+  "programs": 87,
+  "display": "SS Action",
+  "country_match": true
+ },
+ "SuperSport LaLiga": {
+  "epg_id": "SS.La.Liga.za",
+  "epg_source": "ZA1",
+  "score": 1.0,
+  "programs": 78,
+  "display": "SS La Liga",
+  "country_match": true
+ },
+ "SuperSport Premier league": {
+  "epg_id": "SS.Premier.League.za",
+  "epg_source": "ZA1",
+  "score": 1.0,
+  "programs": 152,
+  "display": "SS Premier League",
+  "country_match": true
+ },
+ "Supersport Football": {
+  "epg_id": "SS.Football.za",
+  "epg_source": "ZA1",
+  "score": 1.0,
+  "programs": 74,
+  "display": "SS Football",
+  "country_match": true
+ },
+ "SuperSport Tennis": {
+  "epg_id": "TENNIS.za",
+  "epg_source": "ZA1",
+  "score": 1.0,
+  "programs": 67,
+  "display": "TENNIS",
+  "country_match": true
+ },
+ "Sky Sports F1 DE": {
+  "epg_id": "Sky.Sport.F1.de",
+  "epg_source": "DE1",
+  "score": 1.0,
+  "programs": 56,
+  "display": "Sky Sport F1",
+  "country_match": true
+ },
+ "Sky Sports Golf DE": {
+  "epg_id": "Sky.Sport.Golf.de",
+  "epg_source": "DE1",
+  "score": 1.0,
+  "programs": 60,
+  "display": "Sky Sport Golf",
+  "country_match": true
+ },
+ "Sky Sports Tennis DE": {
+  "epg_id": "Sky.Sport.Tennis.de",
+  "epg_source": "DE1",
+  "score": 1.0,
+  "programs": 58,
+  "display": "Sky Sport Tennis",
+  "country_match": true
+ },
+ "Sky Sports Golf Italy": {
+  "epg_id": "Sky.Sport.Golf.it",
+  "epg_source": "IT1",
+  "score": 1.0,
+  "programs": 47,
+  "display": "Sky Sport Golf",
+  "country_match": true
+ },
+ "Sky Sport Basket Italy": {
+  "epg_id": "Sky.Sport.NBA.it",
+  "epg_source": "IT1",
+  "score": 1.0,
+  "programs": 87,
+  "display": "Sky Sport NBA",
+  "country_match": true
+ },
+ "Sky Sport 256 IT": {
+  "epg_id": "Sky.Sport..256.it",
+  "epg_source": "IT1",
+  "score": 1.0,
+  "programs": 1,
+  "display": "Sky Sport  256",
+  "country_match": true
+ },
+ "Eurosport 1 SW": {
+  "epg_id": "[EUROSHD].Eurosport.1.HD.se",
+  "epg_source": "SE1",
+  "score": 1.0,
+  "programs": 59,
+  "display": "[EUROSHD] Eurosport 1 HD",
+  "country_match": true
+ },
+ "Eurosport 2 SW": {
+  "epg_id": "[EURSP2H].Eurosport.2.HD.se",
+  "epg_source": "SE1",
+  "score": 1.0,
+  "programs": 77,
+  "display": "[EURSP2H] Eurosport 2 HD",
+  "country_match": true
+ },
+ "TV2 Sport X Denmark": {
+  "epg_id": "TV.2.Sport.X.dk",
+  "epg_source": "DK1",
+  "score": 1.0,
+  "programs": 85,
+  "display": "TV 2 Sport X",
+  "country_match": true
+ },
+ "SporTV2 Brasil": {
+  "epg_id": "SporTV.2.br",
+  "epg_source": "BR2",
+  "score": 1.0,
+  "programs": 46,
+  "display": "SporTV 2",
+  "country_match": true
+ },
+ "SporTV3 Brasil": {
+  "epg_id": "SporTV.3.br",
+  "epg_source": "BR2",
+  "score": 1.0,
+  "programs": 57,
+  "display": "SporTV 3",
+  "country_match": true
+ },
+ "Star Sports Hindi IN": {
+  "epg_id": "STAR.SPORTS.1.HINDI.in",
+  "epg_source": "IN4",
+  "score": 1.0,
+  "programs": 41,
+  "display": "STAR SPORTS 1 HINDI",
+  "country_match": true
+ },
+ "Sky Sports+ Plus": {
+  "epg_id": "SkySp+HD.uk",
+  "epg_source": "UK1",
+  "score": 1.0,
+  "programs": 81,
+  "display": "SkySp+HD",
+  "country_match": true
+ },
+ "La Sexta Spain": {
+  "epg_id": "laSexta.es",
+  "epg_source": "ES1",
+  "score": 1.0,
+  "programs": 87,
+  "display": "laSexta",
+  "country_match": true
+ },
+ "Veronica NL Netherland": {
+  "epg_id": "Veronica./.Disney.Jr..nl",
+  "epg_source": "NL1",
+  "score": 1.0,
+  "programs": 278,
+  "display": "Veronica / Disney Jr.",
+  "country_match": true
+ },
+ "Willow 2 Cricket": {
+  "epg_id": "Willow.2.Xtra.us2",
+  "epg_source": "US2",
+  "score": 1.0,
+  "programs": 102,
+  "display": "Willow 2 Xtra",
+  "country_match": true
+ },
+ "Reelz Channel": {
+  "epg_id": "ReelzChannel.HD.us2",
+  "epg_source": "US2",
+  "score": 1.0,
+  "programs": 127,
+  "display": "ReelzChannel HD",
+  "country_match": true
+ },
+ "beIN Sports MENA English 1": {
+  "epg_id": "beIN_SPORTS1_ENGLISH_Digital_Mono_EN.bein",
+  "epg_source": "BEIN1",
+  "score": 1.0,
+  "programs": 87,
+  "display": "beIN_SPORTS1_ENGLISH_Digital_Mono_EN",
+  "country_match": true
+ },
+ "beIN Sports MENA English 2": {
+  "epg_id": "beIN_SPORTS2_ENGLISH_Digital_Mono_EN.bein",
+  "epg_source": "BEIN1",
+  "score": 1.0,
+  "programs": 36,
+  "display": "beIN_SPORTS2_ENGLISH_Digital_Mono_EN",
+  "country_match": true
  }
 }

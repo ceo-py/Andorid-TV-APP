@@ -64,6 +64,34 @@ def _write_epg(directory, now):
         json.dumps({"last_refresh_utc": now.isoformat()}), encoding="utf-8")
 
 
+def _check_mapping(failures):
+    """4. the mapping table is well formed and the country rule holds."""
+    here = Path(__file__).resolve().parent
+    mapping = json.loads((here / "dlhd_epg_mapping.json").read_text(encoding="utf-8"))
+    for key, entry in mapping.items():
+        missing = [k for k in ("epg_id", "epg_source", "programs", "display")
+                   if k not in entry]
+        if missing:
+            failures.append("mapping %r: missing %s" % (key, ",".join(missing)))
+        elif not entry["epg_id"] or not entry["epg_source"]:
+            failures.append("mapping %r: empty id or source" % key)
+
+    import importlib.util
+    spec = importlib.util.spec_from_file_location(
+        "extend_dlhd_mapping", here / "tools" / "extend_dlhd_mapping.py")
+    tool = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(tool)
+    for name, want in (("Sky Sport 1 NZ", "nz"), ("Polsat Sport Poland", "pl"),
+                       ("Eurosport 1 SW", "se"), ("Star Sports Hindi IN", "in")):
+        got = tool.country_hint(name)
+        if got != want:
+            failures.append("country_hint(%r): %r, expected %r" % (name, got, want))
+    if tool.country_hint("Event SD Stream") is not None:
+        failures.append("country_hint: a name without a country got one")
+    if tool.country_of_id("Novasports1.gr") != "gr":
+        failures.append("country_of_id: Novasports1.gr is not gr")
+
+
 def main():
     now = datetime.now(timezone.utc)
     failures = []
@@ -142,6 +170,8 @@ def main():
         cache_control = not_ready.headers.get("Cache-Control")
         if cache_control != "no-store":
             failures.append("epg-status (no data): Cache-Control is %r" % cache_control)
+
+    _check_mapping(failures)
 
     for failure in failures:
         print("FAIL " + failure)
