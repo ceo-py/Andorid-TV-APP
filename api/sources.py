@@ -64,8 +64,10 @@ SOURCE_URLS: Dict[str, Tuple[str, ...]] = {
     ),
     # The same feed as GLOBETV2, but always from Open-EPG — no dead GitHub
     # URL to try first, and the dates are current so no shifting is needed.
+    # The file was renamed: bulgaria2.xml.gz is a 404, bulgaria.xml.gz is the
+    # live one. It changed the channel ids too (BNT3.bg, not "БНТ 3 HD.bg").
     "OEPG_BG": (
-        "https://www.open-epg.com/files/bulgaria2.xml.gz",
+        "https://www.open-epg.com/files/bulgaria.xml.gz",
     ),
     "IPTVEPG_BG": (
         "https://iptv-epg.org/files/epg-bg.xml.gz",

@@ -702,7 +702,7 @@ ALL_CHANNELS_NOT_SORTED = {
             ],
             "url_hd": "https://www.gledaitv.fan/bnt-3-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/bnt-3-bg.png",
-            "epg_id": "БНТ 3 HD.bg",
+            "epg_id": "BNT3.bg",
             "epg_source": "OEPG_BG",
         },
         "BNT 4": {
@@ -714,7 +714,7 @@ ALL_CHANNELS_NOT_SORTED = {
             ],
             "url_hd": "https://www.gledaitv.fan/bnt-4-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/bnt-4-bg.png",
-            "epg_id": "БНТ 4 HD.bg",
+            "epg_id": "BNT4.bg",
             "epg_source": "OEPG_BG",
         },
         "bTV": {
@@ -753,7 +753,7 @@ ALL_CHANNELS_NOT_SORTED = {
             ],
             "url_hd": "",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/skat-bg.png",
-            "epg_id": "СКАТ.bg",
+            "epg_id": "SKATRu.bg",
             "epg_source": "OEPG_BG",
         },
         "7/8 TV": {
@@ -762,7 +762,7 @@ ALL_CHANNELS_NOT_SORTED = {
             ],
             "url_hd": "",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/7-8-tv-bg.png",
-            "epg_id": "7/8 TV HD.bg",
+            "epg_id": "78TV.bg",
             "epg_source": "OEPG_BG",
         },
         "Evrokom": {
@@ -983,7 +983,7 @@ ALL_CHANNELS_NOT_SORTED = {
             ],
             "url_hd": "",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/travel-tv-bg.png",
-            "epg_id": "Travel TV.bg",
+            "epg_id": "TravelTV.bg",
             "epg_source": "OEPG_BG",
         },
         "TVN": {
@@ -1160,7 +1160,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url": ["https://www.gledaitv.fan/balkanika-tv-live-tv.html", "https://www.gledaitv.fan/balkanika-tv-alternative-live-tv.html"],
             "url_hd": "https://www.gledaitv.fan/balkanika-tv-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/balkanika-music-television-bg.png",
-            "epg_id": "Балканика HD.bg",
+            "epg_id": "Balkanika.bg",
             "epg_source": "OEPG_BG",
         },
         "Rodina Tv": {
@@ -1169,7 +1169,7 @@ ALL_CHANNELS_NOT_SORTED = {
             ],
             "url_hd": "",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/tv-rodina-bg.png",
-            "epg_id": "Rodina TV.bg",
+            "epg_id": "RodinaTV.bg",
             "epg_source": "OEPG_BG",
         },
         "DSTV": {
@@ -1199,7 +1199,7 @@ ALL_CHANNELS_NOT_SORTED = {
             "url": ["https://www.gledaitv.fan/fen-tv-live-tv.html", "https://www.gledaitv.fan/fen-tv-alternative-live-tv.html"],
             "url_hd": "https://www.gledaitv.fan/fen-tv-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/fen-folk-tv-bg.png",
-            "epg_id": "ФЕН ТВ HD.bg",
+            "epg_id": "FENTV.bg",
             "epg_source": "OEPG_BG",
         },
         "Kral Pop Tv": {
@@ -1217,7 +1217,7 @@ ALL_CHANNELS_NOT_SORTED = {
             ],
             "url_hd": "https://www.gledaitv.fan/planeta-folk-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/planeta-folk-bg.png",
-            "epg_id": "Планета Фолк HD.bg",
+            "epg_id": "PlanetaFolk.bg",
             "epg_source": "OEPG_BG",
         },
         "Folklor TV": {
@@ -1237,7 +1237,7 @@ ALL_CHANNELS_NOT_SORTED = {
             ],
             "url_hd": "https://www.gledaitv.fan/planeta-hd-bg-hd-live-tv.html",
             "image": "https://github.com/tv-logo/tv-logos/raw/main/countries/bulgaria/planeta-bg.png",
-            "epg_id": "Планета HD.bg",
+            "epg_id": "PlanetaRu.bg",
             "epg_source": "OEPG_BG",
         },
         "Power Türk": {
@@ -1279,7 +1279,7 @@ ALL_CHANNELS_NOT_SORTED = {
             ],
             "url_hd": "",
             "image": "https://www.predavatel.com/bg/3/asenovgrad_img/tv-tiankov-folk.png",
-            "epg_id": "Тянков Фолк.bg",
+            "epg_id": "TyankovFolk.bg",
             "epg_source": "OEPG_BG",
         },
         "V2Beat TV": {

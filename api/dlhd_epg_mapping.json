@@ -584,11 +584,11 @@
   "country_match": true
  },
  "BNT 3 Bulgaria": {
-  "epg_id": "БНТ 3 HD.bg",
+  "epg_id": "BNT3.bg",
   "epg_source": "OEPG_BG",
   "score": 1.0,
-  "programs": 62,
-  "display": "БНТ 3 HD.bg",
+  "programs": 57,
+  "display": "BNT3.bg",
   "country_match": true
  },
  "BR Fernsehen DE": {
